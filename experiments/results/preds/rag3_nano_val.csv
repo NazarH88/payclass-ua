@@ -1,0 +1,251 @@
+tx_id,gold,config,category,confidence,valid_json,model,prompt_version,latency_ms,tokens_in,tokens_out,cached_in,cached
+1ea06a4b11eb,Зарплата та доходи,rag3_nano,Зарплата та доходи,0.98,True,gpt-5.4-nano,classify_v2,679,2139,23,1792,False
+07235d69eaf4,Продукти,rag3_nano,Продукти,0.98,True,gpt-5.4-nano,classify_v2,916,2096,19,1792,False
+aa8556727e8f,Транспорт і пальне,rag3_nano,Транспорт і пальне,0.98,True,gpt-5.4-nano,classify_v2,967,2095,21,1792,False
+3dc6a917bb92,Продукти,rag3_nano,Продукти,0.98,True,gpt-5.4-nano,classify_v2,704,2095,19,1792,False
+c8b49b5f3f25,Перекази між особами,rag3_nano,Інше,0.78,True,gpt-5.4-nano,classify_v2,634,2166,19,0,False
+b98407c6d931,Комунальні послуги,rag3_nano,Комунальні послуги,0.98,True,gpt-5.4-nano,classify_v2,1098,2141,22,1792,False
+cebb94fba7b3,Кафе та ресторани,rag3_nano,Кафе та ресторани,0.95,True,gpt-5.4-nano,classify_v2,1706,2165,22,1792,True
+6268596bbe87,Розваги та підписки,rag3_nano,Розваги та підписки,0.98,True,gpt-5.4-nano,classify_v2,764,2098,24,0,False
+c3fdf252e177,Одяг і товари,rag3_nano,Одяг і товари,0.85,True,gpt-5.4-nano,classify_v2,763,2135,20,1792,False
+36937e6665f8,Зв'язок та інтернет,rag3_nano,Зв'язок та інтернет,0.98,True,gpt-5.4-nano,classify_v2,824,2139,23,1792,True
+d11a9e0bf7d1,Одяг і товари,rag3_nano,Одяг і товари,0.9,True,gpt-5.4-nano,classify_v2,738,2135,20,1792,False
+9befc466d9c2,Транспорт і пальне,rag3_nano,Транспорт і пальне,0.95,True,gpt-5.4-nano,classify_v2,703,2109,21,1792,False
+ce50f1c7409f,Освіта,rag3_nano,Освіта,0.9,True,gpt-5.4-nano,classify_v2,647,2167,19,1792,False
+35f91b0c1e57,Кафе та ресторани,rag3_nano,Кафе та ресторани,0.95,True,gpt-5.4-nano,classify_v2,835,2165,22,1792,False
+c441478dd223,Інше,rag3_nano,Інше,0.7,True,gpt-5.4-nano,classify_v2,680,2162,19,0,False
+8266a0efb396,Продукти,rag3_nano,Продукти,0.98,True,gpt-5.4-nano,classify_v2,647,2095,19,1792,True
+d4a075b71c21,Податки та збори,rag3_nano,Податки та збори,0.98,True,gpt-5.4-nano,classify_v2,832,2145,22,1792,False
+5d8a41e5b8da,Комунальні послуги,rag3_nano,Комунальні послуги,0.98,True,gpt-5.4-nano,classify_v2,656,2141,22,1792,False
+f3af1324bfaa,Продукти,rag3_nano,Продукти,0.98,True,gpt-5.4-nano,classify_v2,876,2096,19,1792,False
+8dd2713f9185,Кафе та ресторани,rag3_nano,Кафе та ресторани,0.95,True,gpt-5.4-nano,classify_v2,1008,2165,22,1792,True
+a367a716943e,Зарплата та доходи,rag3_nano,Зарплата та доходи,0.98,True,gpt-5.4-nano,classify_v2,678,2139,23,1792,False
+00477098da94,Продукти,rag3_nano,Продукти,0.98,True,gpt-5.4-nano,classify_v2,692,2095,19,0,False
+1d2e1abba39d,Транспорт і пальне,rag3_nano,Транспорт і пальне,0.95,True,gpt-5.4-nano,classify_v2,718,2168,21,1792,False
+73787594bdc8,Зв'язок та інтернет,rag3_nano,Зв'язок та інтернет,0.98,True,gpt-5.4-nano,classify_v2,824,2139,23,1792,True
+c8199f2f3785,Здоров'я та аптеки,rag3_nano,Здоров'я та аптеки,0.98,True,gpt-5.4-nano,classify_v2,1071,2112,24,1792,True
+da0b4efd557b,Одяг і товари,rag3_nano,Інше,0.7,True,gpt-5.4-nano,classify_v2,705,2116,19,1792,False
+ce99b6746e62,Зняття готівки,rag3_nano,Зняття готівки,0.98,True,gpt-5.4-nano,classify_v2,663,2226,23,1792,False
+6a2f126c3b85,Кафе та ресторани,rag3_nano,Кафе та ресторани,0.95,True,gpt-5.4-nano,classify_v2,774,2165,22,1792,False
+8c5c4a1f992e,Транспорт і пальне,rag3_nano,Транспорт і пальне,0.95,True,gpt-5.4-nano,classify_v2,778,2109,21,1792,False
+6e311570f703,Продукти,rag3_nano,Продукти,0.98,True,gpt-5.4-nano,classify_v2,868,2096,19,1792,False
+98fe5f1d6c94,Одяг і товари,rag3_nano,Одяг і товари,0.85,True,gpt-5.4-nano,classify_v2,725,2134,20,1792,False
+a06ca2b5666e,Зарплата та доходи,rag3_nano,Зарплата та доходи,0.78,True,gpt-5.4-nano,classify_v2,804,2180,23,1792,False
+8d486ea6c133,Розваги та підписки,rag3_nano,Розваги та підписки,0.95,True,gpt-5.4-nano,classify_v2,766,2098,24,1792,False
+a2ad398a2d19,Перекази між особами,rag3_nano,Перекази між особами,0.95,True,gpt-5.4-nano,classify_v2,865,2138,23,1792,False
+f6c8450fba43,Продукти,rag3_nano,Продукти,0.98,True,gpt-5.4-nano,classify_v2,629,2096,19,1792,False
+5582fb713329,Кафе та ресторани,rag3_nano,Кафе та ресторани,0.95,True,gpt-5.4-nano,classify_v2,701,2165,22,1792,False
+80ffd338246e,Транспорт і пальне,rag3_nano,Транспорт і пальне,0.95,True,gpt-5.4-nano,classify_v2,718,2168,21,1792,True
+8a4145f2bee9,Продукти,rag3_nano,Продукти,0.98,True,gpt-5.4-nano,classify_v2,750,2096,19,1792,False
+e354361d0dc8,Транспорт і пальне,rag3_nano,Транспорт і пальне,0.95,True,gpt-5.4-nano,classify_v2,877,2168,21,1792,False
+9648a91642a4,Інше,rag3_nano,Інше,0.62,True,gpt-5.4-nano,classify_v2,720,2133,19,1792,False
+58ca31ed7e22,Продукти,rag3_nano,Продукти,0.98,True,gpt-5.4-nano,classify_v2,708,2095,19,1792,False
+11dfa8fb4c43,Транспорт і пальне,rag3_nano,Транспорт і пальне,0.95,True,gpt-5.4-nano,classify_v2,896,2109,21,1792,False
+5f995cf31944,Кафе та ресторани,rag3_nano,Кафе та ресторани,0.95,True,gpt-5.4-nano,classify_v2,752,2165,22,1792,False
+6cb5e69babf6,Здоров'я та аптеки,rag3_nano,Здоров'я та аптеки,0.98,True,gpt-5.4-nano,classify_v2,783,2118,24,1792,False
+e5969f1c5853,Перекази між особами,rag3_nano,Перекази між особами,0.9,True,gpt-5.4-nano,classify_v2,706,2137,23,1792,False
+f667656cdb2c,Освіта,rag3_nano,Освіта,0.72,True,gpt-5.4-nano,classify_v2,730,2201,19,1792,False
+47a4efb62b17,Продукти,rag3_nano,Продукти,0.98,True,gpt-5.4-nano,classify_v2,733,2095,19,1792,False
+cfeacdc5b8c0,Інше,rag3_nano,Зарплата та доходи,0.65,True,gpt-5.4-nano,classify_v2,1028,2145,23,1792,False
+b1859c0a311e,Зарплата та доходи,rag3_nano,Зарплата та доходи,0.72,True,gpt-5.4-nano,classify_v2,837,2272,23,1792,False
+25d6381f7bac,Зарплата та доходи,rag3_nano,Зарплата та доходи,0.95,True,gpt-5.4-nano,classify_v2,651,2139,23,1792,False
+9473d74ba48a,Продукти,rag3_nano,Продукти,0.98,True,gpt-5.4-nano,classify_v2,685,2096,19,1792,False
+02eb54d2c120,Розваги та підписки,rag3_nano,Розваги та підписки,0.98,True,gpt-5.4-nano,classify_v2,764,2098,24,0,True
+45a8720aed00,Транспорт і пальне,rag3_nano,Транспорт і пальне,0.95,True,gpt-5.4-nano,classify_v2,770,2095,21,1792,False
+ceb7e7ceb4cd,Транспорт і пальне,rag3_nano,Транспорт і пальне,0.95,True,gpt-5.4-nano,classify_v2,785,2095,21,1792,False
+e7d98163b06c,Кафе та ресторани,rag3_nano,Кафе та ресторани,0.95,True,gpt-5.4-nano,classify_v2,835,2165,22,1792,True
+1121ec6730d9,Зв'язок та інтернет,rag3_nano,Зв'язок та інтернет,0.98,True,gpt-5.4-nano,classify_v2,724,2141,23,1792,False
+6b577060e745,Зв'язок та інтернет,rag3_nano,Зв'язок та інтернет,0.98,True,gpt-5.4-nano,classify_v2,839,2141,23,1792,False
+0b5ca9392bb7,Продукти,rag3_nano,Продукти,0.98,True,gpt-5.4-nano,classify_v2,717,2095,19,1792,False
+fa7837b9111e,Продукти,rag3_nano,Продукти,0.98,True,gpt-5.4-nano,classify_v2,659,2096,19,1792,False
+1a979959184a,Кафе та ресторани,rag3_nano,Кафе та ресторани,0.95,True,gpt-5.4-nano,classify_v2,774,2165,22,1792,True
+2153e81c8ea3,Транспорт і пальне,rag3_nano,Транспорт і пальне,0.95,True,gpt-5.4-nano,classify_v2,728,2109,21,1792,True
+88859f4a9e19,Перекази між особами,rag3_nano,Перекази між особами,0.95,True,gpt-5.4-nano,classify_v2,749,2137,23,1792,False
+d57e43cdd326,Кафе та ресторани,rag3_nano,Кафе та ресторани,0.95,True,gpt-5.4-nano,classify_v2,787,2167,22,1792,False
+d7a053019d83,Продукти,rag3_nano,Продукти,0.98,True,gpt-5.4-nano,classify_v2,652,2096,19,1792,False
+d2c093791ea1,Зарплата та доходи,rag3_nano,Зарплата та доходи,0.95,True,gpt-5.4-nano,classify_v2,717,2139,23,1792,False
+d0c9b34001d1,Продукти,rag3_nano,Продукти,0.98,True,gpt-5.4-nano,classify_v2,839,2096,19,0,False
+66df023bf22d,Кафе та ресторани,rag3_nano,Кафе та ресторани,0.95,True,gpt-5.4-nano,classify_v2,835,2165,22,1792,True
+254b4ace2646,Перекази між особами,rag3_nano,Перекази між особами,0.95,True,gpt-5.4-nano,classify_v2,772,2137,23,0,True
+f05f8785eecc,Транспорт і пальне,rag3_nano,Транспорт і пальне,0.95,True,gpt-5.4-nano,classify_v2,702,2109,21,1792,True
+8fd7b37cb81a,Розваги та підписки,rag3_nano,Розваги та підписки,0.95,True,gpt-5.4-nano,classify_v2,766,2098,24,1792,True
+25e05eeff00a,Продукти,rag3_nano,Продукти,0.98,True,gpt-5.4-nano,classify_v2,684,2096,19,1792,False
+3eb802ae6420,Зарплата та доходи,rag3_nano,Зарплата та доходи,0.72,True,gpt-5.4-nano,classify_v2,723,2238,23,1792,False
+fd014daf3d6c,Комунальні послуги,rag3_nano,Комунальні послуги,0.98,True,gpt-5.4-nano,classify_v2,1098,2141,22,1792,True
+76b738b83813,Перекази між особами,rag3_nano,Перекази між особами,0.9,True,gpt-5.4-nano,classify_v2,908,2137,23,1792,False
+c9b268ff22fd,Зарплата та доходи,rag3_nano,Зарплата та доходи,0.72,True,gpt-5.4-nano,classify_v2,904,2268,23,1792,False
+0ce813695b19,Кафе та ресторани,rag3_nano,Кафе та ресторани,0.98,True,gpt-5.4-nano,classify_v2,810,2165,22,1792,True
+b0f878b015ba,Продукти,rag3_nano,Продукти,0.98,True,gpt-5.4-nano,classify_v2,688,2095,19,1792,False
+c0c78605eb65,Одяг і товари,rag3_nano,Одяг і товари,0.85,True,gpt-5.4-nano,classify_v2,666,2134,20,1792,False
+6e79201050c5,Комунальні послуги,rag3_nano,Комунальні послуги,0.98,True,gpt-5.4-nano,classify_v2,752,2211,22,1792,False
+b216905d9d54,Перекази між особами,rag3_nano,Перекази між особами,0.98,True,gpt-5.4-nano,classify_v2,1059,2137,23,1792,False
+f0c9dcd24fda,Транспорт і пальне,rag3_nano,Транспорт і пальне,0.95,True,gpt-5.4-nano,classify_v2,737,2109,21,1792,False
+8a98af7418ca,Продукти,rag3_nano,Продукти,0.98,True,gpt-5.4-nano,classify_v2,602,2096,19,1792,False
+75fa64a29aae,Кафе та ресторани,rag3_nano,Кафе та ресторани,0.98,True,gpt-5.4-nano,classify_v2,719,2165,22,1792,False
+4e4d86aa12c9,Податки та збори,rag3_nano,Податки та збори,0.98,True,gpt-5.4-nano,classify_v2,1121,2177,22,1792,False
+7a5eb1cf9f02,Інше,rag3_nano,Інше,0.55,True,gpt-5.4-nano,classify_v2,583,2253,19,1792,False
+50ba2f5b5b66,Транспорт і пальне,rag3_nano,Транспорт і пальне,0.95,True,gpt-5.4-nano,classify_v2,675,2160,21,1792,False
+6117adf9f7fc,Перекази між особами,rag3_nano,Перекази між особами,0.72,True,gpt-5.4-nano,classify_v2,984,2185,23,1792,False
+635c4fc70412,Інше,rag3_nano,Перекази між особами,0.72,True,gpt-5.4-nano,classify_v2,618,2145,23,1792,False
+7317d5732e85,Кафе та ресторани,rag3_nano,Кафе та ресторани,0.98,True,gpt-5.4-nano,classify_v2,628,2183,22,1792,False
+242ded182182,Продукти,rag3_nano,Продукти,0.98,True,gpt-5.4-nano,classify_v2,784,2096,19,1792,False
+c5886ea531f5,Перекази між особами,rag3_nano,Перекази між особами,0.95,True,gpt-5.4-nano,classify_v2,647,2137,23,1792,False
+76e1482821f9,Зарплата та доходи,rag3_nano,Зарплата та доходи,0.95,True,gpt-5.4-nano,classify_v2,675,2139,23,0,False
+94857ba52d99,Продукти,rag3_nano,Продукти,0.98,True,gpt-5.4-nano,classify_v2,769,2096,19,1792,False
+e7135968b332,Розваги та підписки,rag3_nano,Розваги та підписки,0.98,True,gpt-5.4-nano,classify_v2,764,2098,24,0,True
+6323075e4552,Кафе та ресторани,rag3_nano,Кафе та ресторани,0.95,True,gpt-5.4-nano,classify_v2,672,2165,22,1792,False
+e0fc213107c2,Освіта,rag3_nano,Освіта,0.95,True,gpt-5.4-nano,classify_v2,976,2176,19,1792,False
+11db2b376e42,Транспорт і пальне,rag3_nano,Транспорт і пальне,0.95,True,gpt-5.4-nano,classify_v2,813,2095,21,1792,False
+a080da86b06a,Зв'язок та інтернет,rag3_nano,Зв'язок та інтернет,0.98,True,gpt-5.4-nano,classify_v2,849,2141,23,0,True
+13bdd04c4970,Продукти,rag3_nano,Продукти,0.98,True,gpt-5.4-nano,classify_v2,657,2095,19,1792,False
+6b2ae166efd2,Зв'язок та інтернет,rag3_nano,Зв'язок та інтернет,0.98,True,gpt-5.4-nano,classify_v2,824,2139,23,1792,True
+8cc89c580957,Перекази між особами,rag3_nano,Перекази між особами,0.9,True,gpt-5.4-nano,classify_v2,908,2137,23,1792,True
+c1fe7eac05c0,Комунальні послуги,rag3_nano,Комунальні послуги,0.95,True,gpt-5.4-nano,classify_v2,942,2176,22,1792,False
+122a55c99237,Кафе та ресторани,rag3_nano,Кафе та ресторани,0.95,True,gpt-5.4-nano,classify_v2,835,2165,22,1792,True
+0371c90b2163,Одяг і товари,rag3_nano,Одяг і товари,0.78,True,gpt-5.4-nano,classify_v2,551,2146,20,1792,False
+66fee59df345,Одяг і товари,rag3_nano,Одяг і товари,0.9,True,gpt-5.4-nano,classify_v2,700,2185,20,1792,True
+7b06815bc9ca,Транспорт і пальне,rag3_nano,Транспорт і пальне,0.95,True,gpt-5.4-nano,classify_v2,585,2109,21,1792,False
+b038a67bbda3,Продукти,rag3_nano,Продукти,0.98,True,gpt-5.4-nano,classify_v2,916,2096,19,1792,True
+312697f73f9f,Розваги та підписки,rag3_nano,Розваги та підписки,0.95,True,gpt-5.4-nano,classify_v2,690,2098,24,1792,False
+c3651c4e1226,Кафе та ресторани,rag3_nano,Кафе та ресторани,0.9,True,gpt-5.4-nano,classify_v2,870,2143,22,1792,False
+b97cc515dbd6,Кафе та ресторани,rag3_nano,Кафе та ресторани,0.95,True,gpt-5.4-nano,classify_v2,734,2167,22,1792,False
+97dc59b2aeee,Розваги та підписки,rag3_nano,Розваги та підписки,0.95,True,gpt-5.4-nano,classify_v2,811,2098,24,1792,True
+6921c03f18d9,Зарплата та доходи,rag3_nano,Зарплата та доходи,0.7,True,gpt-5.4-nano,classify_v2,689,2232,23,1792,False
+e22fcd2ea4e8,Кафе та ресторани,rag3_nano,Кафе та ресторани,0.95,True,gpt-5.4-nano,classify_v2,1706,2165,22,1792,True
+dc56f4759b2b,Продукти,rag3_nano,Продукти,0.98,True,gpt-5.4-nano,classify_v2,878,2095,19,1792,False
+56975caf42e3,Зарплата та доходи,rag3_nano,Зарплата та доходи,0.95,True,gpt-5.4-nano,classify_v2,962,2139,23,1792,True
+e9b64e1cd2e5,Транспорт і пальне,rag3_nano,Транспорт і пальне,0.95,True,gpt-5.4-nano,classify_v2,885,2109,21,1792,False
+63eadfb06440,Продукти,rag3_nano,Продукти,0.98,True,gpt-5.4-nano,classify_v2,727,2095,19,1792,True
+d9b79bbfc573,Перекази між особами,rag3_nano,Перекази між особами,0.95,True,gpt-5.4-nano,classify_v2,647,2137,23,1792,True
+13719fad873e,Продукти,rag3_nano,Продукти,0.98,True,gpt-5.4-nano,classify_v2,822,2096,19,1792,False
+0f65b3983be1,Здоров'я та аптеки,rag3_nano,Здоров'я та аптеки,0.98,True,gpt-5.4-nano,classify_v2,926,2112,24,1792,False
+ae056da91e2a,Кафе та ресторани,rag3_nano,Кафе та ресторани,0.95,True,gpt-5.4-nano,classify_v2,835,2165,22,1792,True
+065c48bfc86e,Розваги та підписки,rag3_nano,Розваги та підписки,0.95,True,gpt-5.4-nano,classify_v2,766,2098,24,1792,True
+a02f54794cba,Транспорт і пальне,rag3_nano,Транспорт і пальне,0.95,True,gpt-5.4-nano,classify_v2,854,2095,21,1792,False
+53088c6fe092,Продукти,rag3_nano,Продукти,0.98,True,gpt-5.4-nano,classify_v2,589,2095,19,1792,False
+e0930ed08ce6,Комунальні послуги,rag3_nano,Комунальні послуги,0.98,True,gpt-5.4-nano,classify_v2,1098,2141,22,1792,True
+1b72e2d5c9b1,Здоров'я та аптеки,rag3_nano,Здоров'я та аптеки,0.95,True,gpt-5.4-nano,classify_v2,675,2165,24,1792,False
+dd6bd968dc24,Освіта,rag3_nano,Освіта,0.9,True,gpt-5.4-nano,classify_v2,879,2222,19,1792,False
+c5e645488a63,Інше,rag3_nano,Інше,0.7,True,gpt-5.4-nano,classify_v2,753,2184,19,1792,False
+278d6cd3712e,Кафе та ресторани,rag3_nano,Кафе та ресторани,0.9,True,gpt-5.4-nano,classify_v2,685,2143,22,1792,False
+43e5f47ed60f,Кафе та ресторани,rag3_nano,Кафе та ресторани,0.98,True,gpt-5.4-nano,classify_v2,810,2165,22,1792,True
+ef2916fa0de9,Транспорт і пальне,rag3_nano,Транспорт і пальне,0.95,True,gpt-5.4-nano,classify_v2,640,2109,21,1792,False
+783aaf415252,Перекази між особами,rag3_nano,Перекази між особами,0.98,True,gpt-5.4-nano,classify_v2,627,2137,23,1792,False
+53b577fdfa15,Продукти,rag3_nano,Продукти,0.98,True,gpt-5.4-nano,classify_v2,608,2095,19,1792,False
+1d7964cbf60c,Здоров'я та аптеки,rag3_nano,Здоров'я та аптеки,0.98,True,gpt-5.4-nano,classify_v2,864,2118,24,1792,False
+6869e1cecaec,Транспорт і пальне,rag3_nano,Транспорт і пальне,0.98,True,gpt-5.4-nano,classify_v2,768,2095,21,1792,False
+8a5d3516c071,Продукти,rag3_nano,Продукти,0.98,True,gpt-5.4-nano,classify_v2,686,2096,19,1792,False
+0a9bda8d3bd4,Транспорт і пальне,rag3_nano,Транспорт і пальне,0.95,True,gpt-5.4-nano,classify_v2,887,2095,21,1792,False
+0cc735c1e1bd,Зняття готівки,rag3_nano,Зняття готівки,0.98,True,gpt-5.4-nano,classify_v2,647,2304,23,1792,False
+5b0f425d84b3,Кафе та ресторани,rag3_nano,Кафе та ресторани,0.95,True,gpt-5.4-nano,classify_v2,835,2165,22,1792,True
+9f6dfd2057af,Зняття готівки,rag3_nano,Зняття готівки,0.98,True,gpt-5.4-nano,classify_v2,913,2298,23,1792,False
+0fc770a87f64,Продукти,rag3_nano,Продукти,0.98,True,gpt-5.4-nano,classify_v2,1175,2096,19,1792,False
+e84b9e00f703,Зняття готівки,rag3_nano,Зняття готівки,0.98,True,gpt-5.4-nano,classify_v2,935,2203,23,1792,False
+9d70e1f382c4,Перекази між особами,rag3_nano,Перекази між особами,0.95,True,gpt-5.4-nano,classify_v2,772,2137,23,0,True
+1a0ad93fb31f,Розваги та підписки,rag3_nano,Розваги та підписки,0.98,True,gpt-5.4-nano,classify_v2,864,2098,24,1792,False
+23e80ccf8314,Інше,rag3_nano,Перекази між особами,0.72,True,gpt-5.4-nano,classify_v2,618,2145,23,1792,True
+9963bb0f8fb8,Зарплата та доходи,rag3_nano,Зарплата та доходи,0.98,True,gpt-5.4-nano,classify_v2,723,2139,23,1792,False
+1929864dc23d,Продукти,rag3_nano,Продукти,0.98,True,gpt-5.4-nano,classify_v2,639,2096,19,1792,False
+384da5e1184d,Розваги та підписки,rag3_nano,Розваги та підписки,0.98,True,gpt-5.4-nano,classify_v2,764,2098,24,0,True
+b2f51735716e,Кафе та ресторани,rag3_nano,Кафе та ресторани,0.95,True,gpt-5.4-nano,classify_v2,1706,2165,22,1792,True
+1639456f402c,Транспорт і пальне,rag3_nano,Транспорт і пальне,0.95,True,gpt-5.4-nano,classify_v2,785,2095,21,1792,True
+eacd114fa467,Податки та збори,rag3_nano,Податки та збори,0.95,True,gpt-5.4-nano,classify_v2,753,2160,22,1792,False
+aacde82db962,Перекази між особами,rag3_nano,Перекази між особами,0.78,True,gpt-5.4-nano,classify_v2,669,2217,23,1792,False
+5d2379ecfbd2,Здоров'я та аптеки,rag3_nano,Здоров'я та аптеки,0.98,True,gpt-5.4-nano,classify_v2,668,2118,24,1792,False
+c60498b65ffa,Продукти,rag3_nano,Продукти,0.98,True,gpt-5.4-nano,classify_v2,954,2096,19,1792,False
+9bee32ce56d5,Зв'язок та інтернет,rag3_nano,Зв'язок та інтернет,0.98,True,gpt-5.4-nano,classify_v2,824,2139,23,1792,True
+a1baf74fe48f,Перекази між особами,rag3_nano,Перекази між особами,0.95,True,gpt-5.4-nano,classify_v2,749,2137,23,1792,True
+df4466237f38,Кафе та ресторани,rag3_nano,Кафе та ресторани,0.98,True,gpt-5.4-nano,classify_v2,810,2165,22,1792,True
+bf8664416b7d,Одяг і товари,rag3_nano,Одяг і товари,0.85,True,gpt-5.4-nano,classify_v2,725,2134,20,1792,True
+d6ba383572b1,Транспорт і пальне,rag3_nano,Транспорт і пальне,0.95,True,gpt-5.4-nano,classify_v2,737,2109,21,1792,True
+335c1f68d22a,Продукти,rag3_nano,Продукти,0.98,True,gpt-5.4-nano,classify_v2,842,2096,19,1792,False
+a3d86273bce8,Податки та збори,rag3_nano,Податки та збори,0.98,True,gpt-5.4-nano,classify_v2,832,2145,22,1792,True
+d175a45603da,Транспорт і пальне,rag3_nano,Транспорт і пальне,0.98,True,gpt-5.4-nano,classify_v2,768,2095,21,1792,True
+1b3aa5307e7c,Кафе та ресторани,rag3_nano,Кафе та ресторани,0.95,True,gpt-5.4-nano,classify_v2,1706,2165,22,1792,True
+526a94fba957,Продукти,rag3_nano,Продукти,0.98,True,gpt-5.4-nano,classify_v2,565,2095,19,1792,False
+39807eb0f93f,Зарплата та доходи,rag3_nano,Зарплата та доходи,0.98,True,gpt-5.4-nano,classify_v2,679,2139,23,1792,True
+705e4e999014,Транспорт і пальне,rag3_nano,Транспорт і пальне,0.95,True,gpt-5.4-nano,classify_v2,821,2109,21,1792,False
+598cb0a816c6,Перекази між особами,rag3_nano,Перекази між особами,0.98,True,gpt-5.4-nano,classify_v2,683,2137,23,1792,False
+85d0d6f23750,Податки та збори,rag3_nano,Податки та збори,0.98,True,gpt-5.4-nano,classify_v2,679,2146,22,1792,False
+f932cf4ad40c,Продукти,rag3_nano,Продукти,0.98,True,gpt-5.4-nano,classify_v2,718,2096,19,1792,False
+fb054a2bb5d5,Здоров'я та аптеки,rag3_nano,Здоров'я та аптеки,0.98,True,gpt-5.4-nano,classify_v2,743,2112,24,1792,False
+b33fb8916085,Кафе та ресторани,rag3_nano,Кафе та ресторани,0.98,True,gpt-5.4-nano,classify_v2,810,2165,22,1792,True
+6d9d3625ea14,Розваги та підписки,rag3_nano,Розваги та підписки,0.95,True,gpt-5.4-nano,classify_v2,766,2098,24,1792,True
+43089851b8dc,Транспорт і пальне,rag3_nano,Транспорт і пальне,0.95,True,gpt-5.4-nano,classify_v2,854,2095,21,1792,True
+ba971f14ac36,Транспорт і пальне,rag3_nano,Транспорт і пальне,0.95,True,gpt-5.4-nano,classify_v2,887,2095,21,1792,True
+d997b2e766c5,Продукти,rag3_nano,Продукти,0.98,True,gpt-5.4-nano,classify_v2,1063,2095,19,1792,False
+5ef533ab9013,Комунальні послуги,rag3_nano,Комунальні послуги,0.98,True,gpt-5.4-nano,classify_v2,1098,2141,22,1792,True
+a594a2f50cfb,Кафе та ресторани,rag3_nano,Кафе та ресторани,0.95,True,gpt-5.4-nano,classify_v2,1706,2165,22,1792,True
+ed409b1f9266,Продукти,rag3_nano,Продукти,0.98,True,gpt-5.4-nano,classify_v2,683,2096,19,1792,True
+be04470a9001,Комунальні послуги,rag3_nano,Комунальні послуги,0.65,True,gpt-5.4-nano,classify_v2,881,2178,22,1792,False
+142e48f6b067,Транспорт і пальне,rag3_nano,Транспорт і пальне,0.95,True,gpt-5.4-nano,classify_v2,698,2109,21,1792,False
+8bbfd2a1bebb,Перекази між особами,rag3_nano,Перекази між особами,0.95,True,gpt-5.4-nano,classify_v2,772,2137,23,0,True
+291c82fcb060,Продукти,rag3_nano,Продукти,0.98,True,gpt-5.4-nano,classify_v2,823,2095,19,1792,True
+397ab3bafaa0,Зняття готівки,rag3_nano,Зняття готівки,0.98,True,gpt-5.4-nano,classify_v2,764,2293,23,1792,False
+b8331b066351,Продукти,rag3_nano,Продукти,0.98,True,gpt-5.4-nano,classify_v2,613,2096,19,1792,False
+4a81085e8ac1,Кафе та ресторани,rag3_nano,Кафе та ресторани,0.98,True,gpt-5.4-nano,classify_v2,810,2165,22,1792,True
+41fb1d0dd971,Кафе та ресторани,rag3_nano,Кафе та ресторани,0.98,True,gpt-5.4-nano,classify_v2,879,2204,22,1792,False
+ba19c511fdb5,Продукти,rag3_nano,Продукти,0.98,True,gpt-5.4-nano,classify_v2,795,2096,19,1792,False
+732c5a2e19fe,Комунальні послуги,rag3_nano,Комунальні послуги,0.98,True,gpt-5.4-nano,classify_v2,1003,2141,22,1792,False
+86026c76ff06,Інше,rag3_nano,Зарплата та доходи,0.65,True,gpt-5.4-nano,classify_v2,1028,2145,23,1792,True
+f68bc1e8912b,Перекази між особами,rag3_nano,Перекази між особами,0.98,True,gpt-5.4-nano,classify_v2,627,2137,23,1792,True
+15d2155edf79,Податки та збори,rag3_nano,Податки та збори,0.95,True,gpt-5.4-nano,classify_v2,871,2184,22,1792,False
+b59c0e72397c,Зарплата та доходи,rag3_nano,Зарплата та доходи,0.7,True,gpt-5.4-nano,classify_v2,933,2145,23,1792,False
+be0d45bcc7cb,Освіта,rag3_nano,Освіта,0.9,True,gpt-5.4-nano,classify_v2,868,2245,19,1792,False
+3326bc228d0c,Зняття готівки,rag3_nano,Зняття готівки,0.98,True,gpt-5.4-nano,classify_v2,645,2214,23,1792,False
+4f6bcbf27755,Зв'язок та інтернет,rag3_nano,Зв'язок та інтернет,0.98,True,gpt-5.4-nano,classify_v2,736,2141,23,1792,True
+a64cbca495dc,Перекази між особами,rag3_nano,Перекази між особами,0.78,True,gpt-5.4-nano,classify_v2,850,2279,23,1792,False
+02716eddb2cf,Розваги та підписки,rag3_nano,Розваги та підписки,0.95,True,gpt-5.4-nano,classify_v2,690,2098,24,1792,True
+4fd922835928,Кафе та ресторани,rag3_nano,Кафе та ресторани,0.9,True,gpt-5.4-nano,classify_v2,1052,2143,22,1792,True
+28f7808fd3f8,Розваги та підписки,rag3_nano,Розваги та підписки,0.95,True,gpt-5.4-nano,classify_v2,766,2098,24,1792,True
+f6a3f381ad1e,Кафе та ресторани,rag3_nano,Кафе та ресторани,0.9,True,gpt-5.4-nano,classify_v2,715,2143,22,1792,False
+77aaa0e5ef47,Розваги та підписки,rag3_nano,Розваги та підписки,0.95,True,gpt-5.4-nano,classify_v2,811,2098,24,1792,True
+39b4b5aa255f,Освіта,rag3_nano,Освіта,0.95,True,gpt-5.4-nano,classify_v2,644,2202,19,1792,False
+bb124ee6618e,Перекази між особами,rag3_nano,Перекази між особами,0.78,True,gpt-5.4-nano,classify_v2,664,2215,23,1792,False
+3a4630349e97,Одяг і товари,rag3_nano,Одяг і товари,0.9,True,gpt-5.4-nano,classify_v2,754,2134,20,1792,False
+de82c3a98199,Розваги та підписки,rag3_nano,Розваги та підписки,0.95,True,gpt-5.4-nano,classify_v2,690,2098,24,1792,True
+c5d6ef4b59e8,Кафе та ресторани,rag3_nano,Кафе та ресторани,0.98,True,gpt-5.4-nano,classify_v2,1034,2184,22,1792,False
+7ab0c09d1639,Здоров'я та аптеки,rag3_nano,Здоров'я та аптеки,0.98,True,gpt-5.4-nano,classify_v2,1379,2166,24,1792,False
+99be2f8efc4f,Одяг і товари,rag3_nano,Одяг і товари,0.85,True,gpt-5.4-nano,classify_v2,763,2135,20,1792,True
+97c21bc88921,Зняття готівки,rag3_nano,Зняття готівки,0.98,True,gpt-5.4-nano,classify_v2,1450,2301,23,1792,False
+ce21bebeffb2,Комунальні послуги,rag3_nano,Комунальні послуги,0.98,True,gpt-5.4-nano,classify_v2,777,2142,22,1792,True
+68dc7083f446,Податки та збори,rag3_nano,Податки та збори,0.95,True,gpt-5.4-nano,classify_v2,721,2192,22,1792,False
+906bcc2a03e1,Комунальні послуги,rag3_nano,Комунальні послуги,0.98,True,gpt-5.4-nano,classify_v2,656,2141,22,1792,True
+41a4e21d20d6,Зняття готівки,rag3_nano,Зняття готівки,0.98,True,gpt-5.4-nano,classify_v2,699,2308,23,1792,False
+2136c889894e,Перекази між особами,rag3_nano,Перекази між особами,0.78,True,gpt-5.4-nano,classify_v2,602,2239,23,1792,False
+4a798b527fba,Здоров'я та аптеки,rag3_nano,Здоров'я та аптеки,0.98,True,gpt-5.4-nano,classify_v2,783,2118,24,1792,True
+aa0263795f50,Освіта,rag3_nano,Освіта,0.9,True,gpt-5.4-nano,classify_v2,789,2206,19,1792,False
+430bf343ae6f,Продукти,rag3_nano,Продукти,0.98,True,gpt-5.4-nano,classify_v2,727,2095,19,1792,True
+3a3d19ce370a,Освіта,rag3_nano,Освіта,0.9,True,gpt-5.4-nano,classify_v2,768,2233,19,1792,False
+bbc8e2a59a78,Зв'язок та інтернет,rag3_nano,Зв'язок та інтернет,0.9,True,gpt-5.4-nano,classify_v2,853,2186,23,1792,False
+58a4823ebbcc,Транспорт і пальне,rag3_nano,Транспорт і пальне,0.98,True,gpt-5.4-nano,classify_v2,719,2095,21,1792,False
+fa06a8e19c7e,Розваги та підписки,rag3_nano,Розваги та підписки,0.98,True,gpt-5.4-nano,classify_v2,864,2098,24,1792,True
+d129c3720d1c,Здоров'я та аптеки,rag3_nano,Здоров'я та аптеки,0.98,True,gpt-5.4-nano,classify_v2,864,2118,24,1792,True
+6d133e0a80b4,Податки та збори,rag3_nano,Податки та збори,0.98,True,gpt-5.4-nano,classify_v2,1077,2200,22,1792,False
+604b2fd46a7a,Інше,rag3_nano,Інше,0.7,True,gpt-5.4-nano,classify_v2,638,2151,19,1792,False
+6e31b2188acd,Інше,rag3_nano,Інше,0.55,True,gpt-5.4-nano,classify_v2,659,2155,19,1792,True
+4722d9789b8a,Одяг і товари,rag3_nano,Одяг і товари,0.85,True,gpt-5.4-nano,classify_v2,635,2134,20,1792,False
+d000bef3beb9,Продукти,rag3_nano,Продукти,0.98,True,gpt-5.4-nano,classify_v2,1018,2095,19,1792,False
+e556ae3b6736,Здоров'я та аптеки,rag3_nano,Здоров'я та аптеки,0.98,True,gpt-5.4-nano,classify_v2,808,2221,24,1792,False
+90c90ed63b2d,Перекази між особами,rag3_nano,Перекази між особами,0.72,True,gpt-5.4-nano,classify_v2,674,2247,23,1792,False
+50685430c0b1,Одяг і товари,rag3_nano,Одяг і товари,0.9,True,gpt-5.4-nano,classify_v2,733,2135,20,1792,False
+3e4f10c74f80,Інше,rag3_nano,Інше,0.62,True,gpt-5.4-nano,classify_v2,706,2160,19,1792,False
+1f58b054fa23,Розваги та підписки,rag3_nano,Розваги та підписки,0.98,True,gpt-5.4-nano,classify_v2,918,2098,24,1792,False
+0e85e8b9cf42,Розваги та підписки,rag3_nano,Розваги та підписки,0.95,True,gpt-5.4-nano,classify_v2,698,2098,24,1792,False
+07724fcaf9cb,Податки та збори,rag3_nano,Податки та збори,0.98,True,gpt-5.4-nano,classify_v2,832,2145,22,1792,True
+8c9ce0abe142,Зв'язок та інтернет,rag3_nano,Зв'язок та інтернет,0.95,True,gpt-5.4-nano,classify_v2,956,2233,23,1792,False
+eb687f970350,Інше,rag3_nano,Інше,0.62,True,gpt-5.4-nano,classify_v2,816,2180,19,1792,False
+46111fe046d2,Зв'язок та інтернет,rag3_nano,Зв'язок та інтернет,0.95,True,gpt-5.4-nano,classify_v2,972,2172,23,1792,True
+028cda726887,Зарплата та доходи,rag3_nano,Зарплата та доходи,0.72,True,gpt-5.4-nano,classify_v2,788,2262,23,1792,False
+1c1e981d721b,Транспорт і пальне,rag3_nano,Транспорт і пальне,0.95,True,gpt-5.4-nano,classify_v2,665,2095,21,1792,False
+40bc680f1b09,Податки та збори,rag3_nano,Податки та збори,0.98,True,gpt-5.4-nano,classify_v2,816,2145,22,1792,False
+2ba320305ec5,Комунальні послуги,rag3_nano,Комунальні послуги,0.98,True,gpt-5.4-nano,classify_v2,777,2142,22,1792,True
+10b206f9a6dc,Інше,rag3_nano,Інше,0.55,True,gpt-5.4-nano,classify_v2,657,2250,19,1792,False
+3981f06f4897,Зв'язок та інтернет,rag3_nano,Зв'язок та інтернет,0.98,True,gpt-5.4-nano,classify_v2,978,2141,23,1792,False
+5ecec1e570aa,Здоров'я та аптеки,rag3_nano,Здоров'я та аптеки,0.98,True,gpt-5.4-nano,classify_v2,685,2118,24,1792,False
+47e9f65e057a,Освіта,rag3_nano,Освіта,0.95,True,gpt-5.4-nano,classify_v2,763,2177,19,1792,False
+3606cfa1d6bb,Розваги та підписки,rag3_nano,Розваги та підписки,0.98,True,gpt-5.4-nano,classify_v2,864,2098,24,1792,True
+7c10d4504811,Одяг і товари,rag3_nano,Одяг і товари,0.9,True,gpt-5.4-nano,classify_v2,595,2134,20,0,False
+6703ac2a735a,Кафе та ресторани,rag3_nano,Кафе та ресторани,0.95,True,gpt-5.4-nano,classify_v2,735,2167,22,1792,True
+f3219ee76822,Зв'язок та інтернет,rag3_nano,Зв'язок та інтернет,0.98,True,gpt-5.4-nano,classify_v2,738,2141,23,1792,False
+235c067a0dc2,Перекази між особами,rag3_nano,Перекази між особами,0.72,True,gpt-5.4-nano,classify_v2,787,2186,23,1792,False

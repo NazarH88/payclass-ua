@@ -1,0 +1,42 @@
+# Загальні налаштування проєкту. Моделі НЕ хардкодяться в коді — лише тут.
+# Назви моделей уточнюються після запуску scripts/check_openai.py.
+
+models:
+  primary: gpt-5.4-nano      # основна (найновіша nano, перевірено 30.11.2026)
+  comparison: gpt-5.4-mini   # порівняльна (потужніша)
+  embedding: text-embedding-3-small
+
+llm:
+  # "none" вимикає приховане міркування: інакше короткий max_tokens
+  # витрачається на reasoning і відповідь порожня; також лише так працює temperature=0
+  reasoning_effort: none
+  prompt_version: classify_v2  # v1 — базова; v2 — з MCC-підказками (обрано на val)
+  temperature: 0
+  max_tokens_classify: 60
+  max_tokens_extract: 200
+
+# Тарифи, USD за 1 млн токенів (станом на 30.11.2026, developers.openai.com — перевіряти перед звітом)
+pricing:
+  gpt-5.4-nano: {input: 0.20, cached_input: 0.02, output: 1.25}
+  gpt-5.4-mini: {input: 0.75, cached_input: 0.075, output: 4.50}
+  text-embedding-3-small: {input: 0.02, cached_input: 0.02, output: 0.0}
+  batch_discount: 0.5          # Batch API — знижка 50%
+
+cascade:
+  tau2: 0.6                  # обрано на val в E5 (мін. частка LLM при macro-F1 ≥ LLM-only − 0,005)
+  tau3: 0.75                 # обрано на val в E5 (точність відповідей LLM з p ≥ τ3 ≥ 0,99)
+  l2_C: 30                   # регуляризація рівня 2 (обрано на val в E1)
+  rag_k: 3                   # обрано на val в E4 (k=3 краще за k=5)
+  rag_mcc_boost: 0.3         # бонус подібності за однаковий MCC (обрано на val за якістю пошуку)
+
+data:
+  seed: 42
+  split: [0.6, 0.2, 0.2]     # train / val / test
+
+paths:
+  cache_db: cache/api_cache.sqlite
+  results_dir: experiments/results
+
+safety:
+  # Будь-який прогін більше за це число транзакцій — лише після підтвердження користувача
+  confirm_above_n: 50

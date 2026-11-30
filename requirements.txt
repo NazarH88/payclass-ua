@@ -1,0 +1,25 @@
+# Дані та обчислення
+pandas>=2.2
+numpy>=1.26
+openpyxl>=3.1          # читання XLSX-виписок
+
+# LLM та конфігурація
+openai>=1.50
+pydantic>=2.7
+python-dotenv>=1.0
+PyYAML>=6.0
+tiktoken>=0.7          # підрахунок токенів для оцінки вартості
+
+# ML та статистика
+scikit-learn>=1.5
+scipy>=1.13
+statsmodels>=0.14      # тест Мак-Немара
+
+# Візуалізація
+matplotlib>=3.8
+seaborn>=0.13
+plotly>=5.22
+
+# Інтерфейс
+streamlit>=1.38
+tabulate>=0.9          # таблиці Markdown для звіту

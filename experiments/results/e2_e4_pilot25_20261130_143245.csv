@@ -1,0 +1,6 @@
+config,split,n,accuracy,macro_f1,ece,valid_json_share,latency_mean_ms,latency_p95_ms,tokens_in_per_tx,tokens_out_per_tx,cached_in_share,cost_per_1000_usd,new_requests
+zs_nano,val,25,1.0,0.7857,0.0512,1.0,,,1995,22,0.862,0.1164,0
+zs_mini,val,25,0.96,0.6905,0.0388,1.0,1516.0,2423.0,1995,22,0.862,0.4326,23
+fs_nano,val,25,1.0,0.7857,0.0448,1.0,870.0,1037.0,2386,22,0.721,0.1946,23
+rag3_nano,val,25,1.0,0.7857,0.058,1.0,855.0,1069.0,2137,22,0.738,0.1707,23
+rag5_nano,val,25,0.96,0.6905,0.0652,1.0,770.0,950.0,2201,22,0.782,0.1578,23

@@ -1,0 +1,7 @@
+method,split,n,accuracy,macro_f1,coverage,precision_on_covered,ece
+rules,val,250,0.888,0.892,0.836,1.0,
+rules,test,269,0.7063,0.8052,0.6729,1.0,
+tfidf_logreg,val,250,0.916,0.8914,,,0.7719
+tfidf_logreg,test,269,0.8773,0.8565,,,0.7299
+embedding_logreg,val,250,0.956,0.9407,,,0.1825
+embedding_logreg,test,269,0.9703,0.96,,,0.1599

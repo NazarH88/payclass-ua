@@ -1,0 +1,58 @@
+# Рівень 1 каскаду: детерміновані правила (confidence = 1.0).
+#
+# 1) keyword_rules — регулярні вирази (без регістру) за описом транзакції, написані вручну
+#    на основі знань предметної області. Перевіряються ПО ЧЕРЗІ, спрацьовує перше.
+#    sign: expense | income | any — для яких сум правило діє.
+# 2) MCC-таблиця — будується автоматично з train (config/mcc_map.yaml):
+#    .venv/bin/python -m core.rules --build-mcc
+#    Беруться лише MCC з чистотою ≥ mcc_min_purity і кількістю ≥ mcc_min_support.
+
+mcc_min_purity: 0.95
+mcc_min_support: 3
+mcc_sign: expense          # MCC-правило лише для витрат (надходження з MCC магазину — це повернення)
+
+keyword_rules:
+  - id: cash
+    category: Зняття готівки
+    pattern: 'банкомат|\batm\b|зняття готівки|видача готівки|cash withdrawal'
+    sign: expense
+
+  - id: taxes
+    category: Податки та збори
+    pattern: 'податок|податков|\bєсв\b|держмито|адмінзбір|адміністративний збір|штраф|держпослуг'
+    sign: expense
+
+  - id: income
+    category: Зарплата та доходи
+    pattern: 'зарплат|заробітн|аванс|преміі?я|гонорар|дохід|доходу|фриланс|кешбек|cashback|повернення коштів'
+    sign: income
+
+  - id: utilities
+    category: Комунальні послуги
+    pattern: 'водоканал|\bгаз|електроенерг|теплоенерго|теплопост|осбб|квартплат|комунальн|вивіз сміття|утримання будинку'
+    sign: expense
+
+  - id: telecom
+    category: Зв'язок та інтернет
+    pattern: 'kyivstar|київстар|lifecell|vodafone|поповнення мобільного|домашній інтернет|lanet|\bланет\b|\bволя\b|volia|укртелеком'
+    sign: expense
+
+  - id: subscriptions
+    category: Розваги та підписки
+    pattern: 'netflix|spotify|youtube premium|google one|apple\.com|\bsteam\b|multiplex|planeta kino|планета кіно|кінотеатр'
+    sign: expense
+
+  - id: pharmacy
+    category: Здоров'я та аптеки
+    pattern: 'аптек|pharm'
+    sign: expense
+
+  - id: p2p_in
+    category: Перекази між особами
+    pattern: '^(переказ )?від: \[name\]'
+    sign: income
+
+  - id: rent_charity
+    category: Інше
+    pattern: 'оренда (житла|квартири)|благодійн|донат'
+    sign: expense

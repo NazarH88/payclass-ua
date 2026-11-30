@@ -1,0 +1,23 @@
+{
+  "model": "gpt-5.4-nano",
+  "prompt_version": "classify_v1",
+  "n": 28,
+  "valid_json_share": 1.0,
+  "accuracy": 0.8571,
+  "macro_f1": 0.8333,
+  "cohen_kappa": 0.8462,
+  "mean_confidence": 0.791,
+  "tokens_in": 40747,
+  "tokens_out": 606,
+  "cached_in": 0,
+  "new_requests": 24,
+  "from_cache": 4,
+  "latency_mean_ms": 895,
+  "latency_p95_ms": 1085,
+  "cost_usd": 0.00891,
+  "cost_per_1000_usd": 0.3181,
+  "est_full_dataset_usd": 0.4078,
+  "date": "20261130_132705",
+  "temperature": 0,
+  "reasoning_effort": "none"
+}

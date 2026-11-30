@@ -1,0 +1,43 @@
+tx_id,gold,category,confidence,valid_json,model,prompt_version,latency_ms,tokens_in,tokens_out,cached_in,cached
+dd6bd968dc24,Освіта,Освіта,0.9,True,gpt-5.4-nano,classify_v2,954,2024,19,1792,False
+3326bc228d0c,Зняття готівки,Зняття готівки,0.98,True,gpt-5.4-nano,classify_v2,970,2017,23,1792,False
+9bee32ce56d5,Зв'язок та інтернет,Зв'язок та інтернет,0.98,True,gpt-5.4-nano,classify_v2,917,1989,23,1792,False
+39b4b5aa255f,Освіта,Освіта,0.95,True,gpt-5.4-nano,classify_v2,991,2005,19,1792,False
+39807eb0f93f,Зарплата та доходи,Зарплата та доходи,0.95,True,gpt-5.4-nano,classify_v2,890,1998,23,0,False
+e9b64e1cd2e5,Транспорт і пальне,Транспорт і пальне,0.95,True,gpt-5.4-nano,classify_v2,953,1994,21,0,False
+fd014daf3d6c,Комунальні послуги,Комунальні послуги,0.98,True,gpt-5.4-nano,classify_v2,954,1993,22,1792,False
+a64cbca495dc,Перекази між особами,Перекази між особами,0.78,True,gpt-5.4-nano,classify_v2,891,2039,23,1792,False
+68dc7083f446,Податки та збори,Податки та збори,0.95,True,gpt-5.4-nano,classify_v2,682,2015,22,1792,False
+f3219ee76822,Зв'язок та інтернет,Зв'язок та інтернет,0.98,True,gpt-5.4-nano,classify_v2,724,1991,23,1792,False
+88859f4a9e19,Перекази між особами,Перекази між особами,0.9,True,gpt-5.4-nano,classify_v2,686,1997,23,1792,False
+9f6dfd2057af,Зняття готівки,Зняття готівки,0.98,True,gpt-5.4-nano,classify_v2,658,2039,23,0,False
+ae056da91e2a,Кафе та ресторани,Кафе та ресторани,0.95,True,gpt-5.4-nano,classify_v2,874,1994,22,1792,False
+d129c3720d1c,Здоров'я та аптеки,Здоров'я та аптеки,0.98,True,gpt-5.4-nano,classify_v2,796,1995,24,1792,False
+5582fb713329,Кафе та ресторани,Кафе та ресторани,0.95,True,gpt-5.4-nano,classify_v2,933,1994,22,1792,False
+94857ba52d99,Продукти,Продукти,0.98,True,gpt-5.4-nano,classify_v2,627,1992,19,0,False
+df4466237f38,Кафе та ресторани,Кафе та ресторани,0.95,True,gpt-5.4-nano,classify_v2,783,1994,22,1792,False
+1f58b054fa23,Розваги та підписки,Розваги та підписки,0.95,True,gpt-5.4-nano,classify_v2,871,1989,24,1792,False
+d7a053019d83,Продукти,Продукти,0.98,True,gpt-5.4-nano,classify_v2,745,1992,19,1792,False
+eb687f970350,Інше,Інше,0.62,True,gpt-5.4-nano,classify_v2,740,2008,19,1792,False
+aa0263795f50,Освіта,Освіта,0.9,True,gpt-5.4-nano,classify_v2,818,2026,19,1792,False
+1ea06a4b11eb,Зарплата та доходи,Зарплата та доходи,0.95,True,gpt-5.4-nano,classify_v2,890,1998,23,0,True
+5d2379ecfbd2,Здоров'я та аптеки,Здоров'я та аптеки,0.98,True,gpt-5.4-nano,classify_v2,866,1995,24,1792,False
+2153e81c8ea3,Транспорт і пальне,Транспорт і пальне,0.95,True,gpt-5.4-nano,classify_v2,667,1994,21,1792,False
+6e31b2188acd,Інше,Інше,0.65,True,gpt-5.4-nano,classify_v2,851,2001,19,1792,False
+a3d86273bce8,Податки та збори,Податки та збори,0.98,True,gpt-5.4-nano,classify_v2,562,1995,22,1792,False
+0371c90b2163,Одяг і товари,Одяг і товари,0.7,True,gpt-5.4-nano,classify_v2,844,1997,20,1792,False
+c441478dd223,Інше,Інше,0.7,True,gpt-5.4-nano,classify_v2,707,2000,19,1792,False
+6d133e0a80b4,Податки та збори,Податки та збори,0.98,True,gpt-5.4-nano,classify_v2,694,2001,22,1792,False
+1639456f402c,Транспорт і пальне,Транспорт і пальне,0.98,True,gpt-5.4-nano,classify_v2,808,1991,21,1792,False
+56975caf42e3,Зарплата та доходи,Зарплата та доходи,0.9,True,gpt-5.4-nano,classify_v2,812,1998,23,1792,False
+065c48bfc86e,Розваги та підписки,Розваги та підписки,0.95,True,gpt-5.4-nano,classify_v2,727,1989,24,1792,False
+99be2f8efc4f,Одяг і товари,Одяг і товари,0.85,True,gpt-5.4-nano,classify_v2,810,1990,20,1792,False
+d000bef3beb9,Продукти,Продукти,0.98,True,gpt-5.4-nano,classify_v2,655,1991,19,1792,False
+6cb5e69babf6,Здоров'я та аптеки,Здоров'я та аптеки,0.98,True,gpt-5.4-nano,classify_v2,760,1995,24,1792,False
+d11a9e0bf7d1,Одяг і товари,Одяг і товари,0.7,True,gpt-5.4-nano,classify_v2,643,1990,20,1792,False
+732c5a2e19fe,Комунальні послуги,Комунальні послуги,0.98,True,gpt-5.4-nano,classify_v2,819,1993,22,1792,False
+5ef533ab9013,Комунальні послуги,Комунальні послуги,0.98,True,gpt-5.4-nano,classify_v2,954,1993,22,1792,True
+46111fe046d2,Зв'язок та інтернет,Зв'язок та інтернет,0.9,True,gpt-5.4-nano,classify_v2,602,2018,23,1792,False
+97c21bc88921,Зняття готівки,Зняття готівки,0.98,True,gpt-5.4-nano,classify_v2,676,2036,23,1792,False
+f68bc1e8912b,Перекази між особами,Перекази між особами,0.85,True,gpt-5.4-nano,classify_v2,888,1997,23,1792,False
+312697f73f9f,Розваги та підписки,Розваги та підписки,0.95,True,gpt-5.4-nano,classify_v2,832,1989,24,1792,False

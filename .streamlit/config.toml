@@ -1,0 +1,48 @@
+# Тема інтерфейсу PayClass-UA: окремо світла й темна, шрифт Inter, узгоджена палітра графіків.
+
+[client]
+toolbarMode = "minimal"          # прибрати зайві пункти меню розробника
+showSidebarNavigation = true
+
+[browser]
+gatherUsageStats = false
+
+[theme]
+font = "Inter:https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+headingFont = "Inter"
+codeFont = "monospace"
+baseRadius = "0.75rem"
+buttonRadius = "0.6rem"
+showWidgetBorder = true
+showSidebarBorder = true
+baseFontSize = 15
+headingFontWeights = [700, 650, 600, 600, 600, 600]
+metricValueFontWeight = 650
+chartCategoricalColors = ["#6366F1", "#10B981", "#F59E0B", "#EF4444", "#06B6D4", "#8B5CF6", "#EC4899",
+                          "#84CC16", "#F97316", "#14B8A6", "#3B82F6", "#A855F7", "#64748B", "#EAB308"]
+
+[theme.light]
+primaryColor = "#4F46E5"
+backgroundColor = "#F7F8FC"
+secondaryBackgroundColor = "#EEF0F7"
+textColor = "#0F172A"
+borderColor = "#E2E5EF"
+dataframeHeaderBackgroundColor = "#EEF0F7"
+linkColor = "#4F46E5"
+
+[theme.light.sidebar]
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#F1F2F9"
+
+[theme.dark]
+primaryColor = "#818CF8"
+backgroundColor = "#0B1020"
+secondaryBackgroundColor = "#161C2E"
+textColor = "#E5E7EF"
+borderColor = "#263049"
+dataframeHeaderBackgroundColor = "#161C2E"
+linkColor = "#A5B4FC"
+
+[theme.dark.sidebar]
+backgroundColor = "#0F1528"
+secondaryBackgroundColor = "#1A2236"

@@ -1,0 +1,144 @@
+{
+  "date": "20261130_143840",
+  "selection": {
+    "tau2": 0.6,
+    "tau3": 0.75,
+    "tol": 0.005,
+    "l3_min_acc": 0.99,
+    "llm_only_val": {
+      "n": 250,
+      "accuracy": 0.976,
+      "macro_f1": 0.9703
+    },
+    "tau3_table_val_all_llm": [
+      {
+        "tau3": 0.5,
+        "share": 1.0,
+        "acc": 0.976
+      },
+      {
+        "tau3": 0.6,
+        "share": 0.988,
+        "acc": 0.9757
+      },
+      {
+        "tau3": 0.7,
+        "share": 0.964,
+        "acc": 0.9834
+      },
+      {
+        "tau3": 0.75,
+        "share": 0.9,
+        "acc": 0.9956
+      },
+      {
+        "tau3": 0.8,
+        "share": 0.872,
+        "acc": 1.0
+      },
+      {
+        "tau3": 0.85,
+        "share": 0.872,
+        "acc": 1.0
+      },
+      {
+        "tau3": 0.9,
+        "share": 0.848,
+        "acc": 1.0
+      },
+      {
+        "tau3": 0.95,
+        "share": 0.776,
+        "acc": 1.0
+      }
+    ]
+  },
+  "val_at_selected": {
+    "tau2": 0.6,
+    "tau3": 0.75,
+    "n": 250.0,
+    "accuracy": 0.98,
+    "macro_f1": 0.9759,
+    "ece": 0.0454,
+    "macro_f1_with_expert": 0.9759,
+    "llm_share": 0.12,
+    "share_l1": 0.836,
+    "share_l2": 0.044,
+    "share_l3": 0.064,
+    "share_l4_expert": 0.056,
+    "acc_auto": 0.9788,
+    "acc_l3_accepted": 1.0
+  },
+  "test": {
+    "cascade": {
+      "tau2": 0.6,
+      "tau3": 0.75,
+      "n": 269,
+      "accuracy": 0.9926,
+      "macro_f1": 0.9868,
+      "ece": 0.0445,
+      "macro_f1_with_expert": 1.0,
+      "llm_share": 0.0297,
+      "share_l1": 0.6729,
+      "share_l2": 0.2974,
+      "share_l3": 0.0074,
+      "share_l4_expert": 0.0223,
+      "acc_auto": 1.0,
+      "acc_l3_accepted": 1.0
+    },
+    "llm_only_rag3": {
+      "n": 269,
+      "accuracy": 0.9814,
+      "macro_f1": 0.9694,
+      "ece": 0.0701
+    },
+    "llm_only_zero_shot": {
+      "n": 269,
+      "accuracy": 0.9405,
+      "macro_f1": 0.906
+    },
+    "mcnemar_cascade_vs_rag3": {
+      "table": [
+        [
+          264,
+          3
+        ],
+        [
+          0,
+          2
+        ]
+      ],
+      "only_a_correct": 3,
+      "only_b_correct": 0,
+      "p_value": 0.25,
+      "significant_0.05": false
+    },
+    "mcnemar_cascade_vs_zero_shot": {
+      "table": [
+        [
+          253,
+          14
+        ],
+        [
+          0,
+          2
+        ]
+      ],
+      "only_a_correct": 14,
+      "only_b_correct": 0,
+      "p_value": 0.0001,
+      "significant_0.05": true
+    },
+    "cost_per_1000_usd": {
+      "cascade": 0.0044,
+      "llm_only_rag3": 0.1398,
+      "llm_only_zero_shot": 0.1058
+    }
+  },
+  "config": {
+    "model": "gpt-5.4-nano",
+    "rag_k": 3,
+    "rag_mcc_boost": 0.3,
+    "l2_C": 30
+  }
+}

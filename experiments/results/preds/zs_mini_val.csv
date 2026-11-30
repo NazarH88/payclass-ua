@@ -1,0 +1,251 @@
+tx_id,gold,config,category,confidence,valid_json,model,prompt_version,latency_ms,tokens_in,tokens_out,cached_in,cached
+1ea06a4b11eb,Зарплата та доходи,zs_mini,Зарплата та доходи,0.99,True,gpt-5.4-mini,classify_v2,1083,1998,23,1792,False
+07235d69eaf4,Продукти,zs_mini,Продукти,0.99,True,gpt-5.4-mini,classify_v2,1016,1992,19,1792,False
+aa8556727e8f,Транспорт і пальне,zs_mini,Транспорт і пальне,0.99,True,gpt-5.4-mini,classify_v2,1072,1991,21,1792,False
+3dc6a917bb92,Продукти,zs_mini,Продукти,0.99,True,gpt-5.4-mini,classify_v2,1151,1991,19,1792,False
+c8b49b5f3f25,Перекази між особами,zs_mini,Інше,0.95,True,gpt-5.4-mini,classify_v2,1074,2010,19,1792,False
+b98407c6d931,Комунальні послуги,zs_mini,Комунальні послуги,0.99,True,gpt-5.4-mini,classify_v2,1198,1993,22,1792,False
+cebb94fba7b3,Кафе та ресторани,zs_mini,Кафе та ресторани,0.99,True,gpt-5.4-mini,classify_v2,2477,1994,22,1792,True
+6268596bbe87,Розваги та підписки,zs_mini,Розваги та підписки,0.99,True,gpt-5.4-mini,classify_v2,1047,1989,24,1792,False
+c3fdf252e177,Одяг і товари,zs_mini,Одяг і товари,0.99,True,gpt-5.4-mini,classify_v2,1021,1990,20,1792,False
+36937e6665f8,Зв'язок та інтернет,zs_mini,Зв'язок та інтернет,0.99,True,gpt-5.4-mini,classify_v2,1275,1989,23,1792,True
+d11a9e0bf7d1,Одяг і товари,zs_mini,Одяг і товари,0.99,True,gpt-5.4-mini,classify_v2,820,1990,20,1792,False
+9befc466d9c2,Транспорт і пальне,zs_mini,Транспорт і пальне,0.99,True,gpt-5.4-mini,classify_v2,1004,1994,21,1792,False
+ce50f1c7409f,Освіта,zs_mini,Освіта,0.98,True,gpt-5.4-mini,classify_v2,1535,1999,19,1792,False
+35f91b0c1e57,Кафе та ресторани,zs_mini,Кафе та ресторани,0.99,True,gpt-5.4-mini,classify_v2,1036,1994,22,1792,False
+c441478dd223,Інше,zs_mini,Інше,0.86,True,gpt-5.4-mini,classify_v2,914,2000,19,1792,False
+8266a0efb396,Продукти,zs_mini,Продукти,0.99,True,gpt-5.4-mini,classify_v2,1013,1991,19,1792,True
+d4a075b71c21,Податки та збори,zs_mini,Податки та збори,0.99,True,gpt-5.4-mini,classify_v2,890,1995,22,1792,False
+5d8a41e5b8da,Комунальні послуги,zs_mini,Комунальні послуги,0.99,True,gpt-5.4-mini,classify_v2,800,1993,22,1792,False
+f3af1324bfaa,Продукти,zs_mini,Продукти,0.99,True,gpt-5.4-mini,classify_v2,748,1992,19,1792,False
+8dd2713f9185,Кафе та ресторани,zs_mini,Кафе та ресторани,0.99,True,gpt-5.4-mini,classify_v2,892,1994,22,1792,True
+a367a716943e,Зарплата та доходи,zs_mini,Зарплата та доходи,0.99,True,gpt-5.4-mini,classify_v2,819,1998,23,1792,False
+00477098da94,Продукти,zs_mini,Продукти,0.99,True,gpt-5.4-mini,classify_v2,963,1991,19,1792,False
+1d2e1abba39d,Транспорт і пальне,zs_mini,Транспорт і пальне,0.99,True,gpt-5.4-mini,classify_v2,1012,1994,21,1792,False
+73787594bdc8,Зв'язок та інтернет,zs_mini,Зв'язок та інтернет,0.99,True,gpt-5.4-mini,classify_v2,1275,1989,23,1792,True
+c8199f2f3785,Здоров'я та аптеки,zs_mini,Здоров'я та аптеки,0.99,True,gpt-5.4-mini,classify_v2,927,1993,24,1792,True
+da0b4efd557b,Одяг і товари,zs_mini,Одяг і товари,0.93,True,gpt-5.4-mini,classify_v2,992,1997,20,1792,False
+ce99b6746e62,Зняття готівки,zs_mini,Зняття готівки,0.99,True,gpt-5.4-mini,classify_v2,970,2026,23,1792,False
+6a2f126c3b85,Кафе та ресторани,zs_mini,Кафе та ресторани,0.99,True,gpt-5.4-mini,classify_v2,883,1994,22,1792,False
+8c5c4a1f992e,Транспорт і пальне,zs_mini,Транспорт і пальне,0.99,True,gpt-5.4-mini,classify_v2,878,1994,21,1792,False
+6e311570f703,Продукти,zs_mini,Продукти,0.99,True,gpt-5.4-mini,classify_v2,768,1992,19,1792,False
+98fe5f1d6c94,Одяг і товари,zs_mini,Одяг і товари,0.98,True,gpt-5.4-mini,classify_v2,1004,1989,20,1792,False
+a06ca2b5666e,Зарплата та доходи,zs_mini,Зарплата та доходи,0.98,True,gpt-5.4-mini,classify_v2,831,2005,23,1792,False
+8d486ea6c133,Розваги та підписки,zs_mini,Розваги та підписки,0.99,True,gpt-5.4-mini,classify_v2,1000,1989,24,1792,False
+a2ad398a2d19,Перекази між особами,zs_mini,Перекази між особами,0.99,True,gpt-5.4-mini,classify_v2,878,1998,23,1792,False
+f6c8450fba43,Продукти,zs_mini,Продукти,0.99,True,gpt-5.4-mini,classify_v2,782,1992,19,1792,False
+5582fb713329,Кафе та ресторани,zs_mini,Кафе та ресторани,0.99,True,gpt-5.4-mini,classify_v2,1019,1994,22,1792,False
+80ffd338246e,Транспорт і пальне,zs_mini,Транспорт і пальне,0.99,True,gpt-5.4-mini,classify_v2,1012,1994,21,1792,True
+8a4145f2bee9,Продукти,zs_mini,Продукти,0.99,True,gpt-5.4-mini,classify_v2,743,1992,19,1792,False
+e354361d0dc8,Транспорт і пальне,zs_mini,Транспорт і пальне,0.99,True,gpt-5.4-mini,classify_v2,1015,1994,21,1792,False
+9648a91642a4,Інше,zs_mini,Одяг і товари,0.98,True,gpt-5.4-mini,classify_v2,1151,2006,20,1792,False
+58ca31ed7e22,Продукти,zs_mini,Продукти,0.99,True,gpt-5.4-mini,classify_v2,890,1991,19,1792,False
+11dfa8fb4c43,Транспорт і пальне,zs_mini,Транспорт і пальне,0.99,True,gpt-5.4-mini,classify_v2,940,1994,21,1792,False
+5f995cf31944,Кафе та ресторани,zs_mini,Кафе та ресторани,0.99,True,gpt-5.4-mini,classify_v2,933,1994,22,1792,False
+6cb5e69babf6,Здоров'я та аптеки,zs_mini,Здоров'я та аптеки,0.99,True,gpt-5.4-mini,classify_v2,810,1995,24,1792,False
+e5969f1c5853,Перекази між особами,zs_mini,Перекази між особами,0.99,True,gpt-5.4-mini,classify_v2,872,1997,23,1792,False
+f667656cdb2c,Освіта,zs_mini,Освіта,0.94,True,gpt-5.4-mini,classify_v2,975,2034,19,1792,False
+47a4efb62b17,Продукти,zs_mini,Продукти,0.99,True,gpt-5.4-mini,classify_v2,1033,1991,19,0,False
+cfeacdc5b8c0,Інше,zs_mini,Перекази між особами,0.78,True,gpt-5.4-mini,classify_v2,940,2005,23,1792,False
+b1859c0a311e,Зарплата та доходи,zs_mini,Зарплата та доходи,0.93,True,gpt-5.4-mini,classify_v2,971,2032,23,1792,False
+25d6381f7bac,Зарплата та доходи,zs_mini,Зарплата та доходи,0.99,True,gpt-5.4-mini,classify_v2,1395,1998,23,1792,False
+9473d74ba48a,Продукти,zs_mini,Продукти,0.99,True,gpt-5.4-mini,classify_v2,978,1992,19,1792,False
+02eb54d2c120,Розваги та підписки,zs_mini,Розваги та підписки,0.99,True,gpt-5.4-mini,classify_v2,1047,1989,24,1792,True
+45a8720aed00,Транспорт і пальне,zs_mini,Транспорт і пальне,0.99,True,gpt-5.4-mini,classify_v2,884,1991,21,1792,False
+ceb7e7ceb4cd,Транспорт і пальне,zs_mini,Транспорт і пальне,0.99,True,gpt-5.4-mini,classify_v2,952,1991,21,1792,False
+e7d98163b06c,Кафе та ресторани,zs_mini,Кафе та ресторани,0.99,True,gpt-5.4-mini,classify_v2,1036,1994,22,1792,True
+1121ec6730d9,Зв'язок та інтернет,zs_mini,Зв'язок та інтернет,0.99,True,gpt-5.4-mini,classify_v2,756,1991,23,1792,False
+6b577060e745,Зв'язок та інтернет,zs_mini,Зв'язок та інтернет,0.99,True,gpt-5.4-mini,classify_v2,843,1991,23,1792,False
+0b5ca9392bb7,Продукти,zs_mini,Продукти,0.99,True,gpt-5.4-mini,classify_v2,845,1991,19,1792,False
+fa7837b9111e,Продукти,zs_mini,Продукти,0.99,True,gpt-5.4-mini,classify_v2,915,1992,19,1792,False
+1a979959184a,Кафе та ресторани,zs_mini,Кафе та ресторани,0.99,True,gpt-5.4-mini,classify_v2,883,1994,22,1792,True
+2153e81c8ea3,Транспорт і пальне,zs_mini,Транспорт і пальне,0.99,True,gpt-5.4-mini,classify_v2,2223,1994,21,1792,True
+88859f4a9e19,Перекази між особами,zs_mini,Перекази між особами,0.99,True,gpt-5.4-mini,classify_v2,948,1997,23,1792,False
+d57e43cdd326,Кафе та ресторани,zs_mini,Кафе та ресторани,0.99,True,gpt-5.4-mini,classify_v2,957,1991,22,1792,False
+d7a053019d83,Продукти,zs_mini,Продукти,0.99,True,gpt-5.4-mini,classify_v2,699,1992,19,0,False
+d2c093791ea1,Зарплата та доходи,zs_mini,Зарплата та доходи,0.98,True,gpt-5.4-mini,classify_v2,807,1998,23,1792,False
+d0c9b34001d1,Продукти,zs_mini,Продукти,0.99,True,gpt-5.4-mini,classify_v2,831,1992,19,1792,False
+66df023bf22d,Кафе та ресторани,zs_mini,Кафе та ресторани,0.99,True,gpt-5.4-mini,classify_v2,1036,1994,22,1792,True
+254b4ace2646,Перекази між особами,zs_mini,Перекази між особами,0.99,True,gpt-5.4-mini,classify_v2,2305,1997,23,1792,True
+f05f8785eecc,Транспорт і пальне,zs_mini,Транспорт і пальне,0.99,True,gpt-5.4-mini,classify_v2,891,1994,21,1792,True
+8fd7b37cb81a,Розваги та підписки,zs_mini,Розваги та підписки,0.99,True,gpt-5.4-mini,classify_v2,1000,1989,24,1792,True
+25e05eeff00a,Продукти,zs_mini,Продукти,0.99,True,gpt-5.4-mini,classify_v2,741,1992,19,1792,False
+3eb802ae6420,Зарплата та доходи,zs_mini,Зарплата та доходи,0.88,True,gpt-5.4-mini,classify_v2,968,2020,23,1792,False
+fd014daf3d6c,Комунальні послуги,zs_mini,Комунальні послуги,0.99,True,gpt-5.4-mini,classify_v2,1198,1993,22,1792,True
+76b738b83813,Перекази між особами,zs_mini,Перекази між особами,0.99,True,gpt-5.4-mini,classify_v2,949,1997,23,1792,False
+c9b268ff22fd,Зарплата та доходи,zs_mini,Зарплата та доходи,0.95,True,gpt-5.4-mini,classify_v2,1351,2033,23,0,False
+0ce813695b19,Кафе та ресторани,zs_mini,Кафе та ресторани,0.99,True,gpt-5.4-mini,classify_v2,2321,1994,22,1792,True
+b0f878b015ba,Продукти,zs_mini,Продукти,0.99,True,gpt-5.4-mini,classify_v2,865,1991,19,0,False
+c0c78605eb65,Одяг і товари,zs_mini,Одяг і товари,0.99,True,gpt-5.4-mini,classify_v2,790,1989,20,0,False
+6e79201050c5,Комунальні послуги,zs_mini,Комунальні послуги,0.99,True,gpt-5.4-mini,classify_v2,919,2007,22,1792,False
+b216905d9d54,Перекази між особами,zs_mini,Перекази між особами,0.99,True,gpt-5.4-mini,classify_v2,970,1997,23,1792,False
+f0c9dcd24fda,Транспорт і пальне,zs_mini,Транспорт і пальне,0.99,True,gpt-5.4-mini,classify_v2,866,1994,21,1792,False
+8a98af7418ca,Продукти,zs_mini,Продукти,0.99,True,gpt-5.4-mini,classify_v2,856,1992,19,1792,False
+75fa64a29aae,Кафе та ресторани,zs_mini,Кафе та ресторани,0.99,True,gpt-5.4-mini,classify_v2,850,1994,22,1792,False
+4e4d86aa12c9,Податки та збори,zs_mini,Податки та збори,0.99,True,gpt-5.4-mini,classify_v2,841,2005,22,1792,False
+7a5eb1cf9f02,Інше,zs_mini,Інше,0.95,True,gpt-5.4-mini,classify_v2,807,2023,19,1792,False
+50ba2f5b5b66,Транспорт і пальне,zs_mini,Транспорт і пальне,0.99,True,gpt-5.4-mini,classify_v2,968,2003,21,1792,False
+6117adf9f7fc,Перекази між особами,zs_mini,Інше,0.78,True,gpt-5.4-mini,classify_v2,1056,2015,19,1792,False
+635c4fc70412,Інше,zs_mini,Перекази між особами,0.78,True,gpt-5.4-mini,classify_v2,896,2005,23,1792,False
+7317d5732e85,Кафе та ресторани,zs_mini,Кафе та ресторани,0.99,True,gpt-5.4-mini,classify_v2,884,2003,22,1792,False
+242ded182182,Продукти,zs_mini,Продукти,0.99,True,gpt-5.4-mini,classify_v2,1006,1992,19,1792,False
+c5886ea531f5,Перекази між особами,zs_mini,Перекази між особами,0.99,True,gpt-5.4-mini,classify_v2,1087,1997,23,1792,False
+76e1482821f9,Зарплата та доходи,zs_mini,Зарплата та доходи,0.99,True,gpt-5.4-mini,classify_v2,821,1998,23,1792,False
+94857ba52d99,Продукти,zs_mini,Продукти,0.99,True,gpt-5.4-mini,classify_v2,901,1992,19,1792,False
+e7135968b332,Розваги та підписки,zs_mini,Розваги та підписки,0.99,True,gpt-5.4-mini,classify_v2,1047,1989,24,1792,True
+6323075e4552,Кафе та ресторани,zs_mini,Кафе та ресторани,0.99,True,gpt-5.4-mini,classify_v2,783,1994,22,1792,False
+e0fc213107c2,Освіта,zs_mini,Освіта,0.99,True,gpt-5.4-mini,classify_v2,934,2000,19,1792,False
+11db2b376e42,Транспорт і пальне,zs_mini,Транспорт і пальне,0.99,True,gpt-5.4-mini,classify_v2,830,1991,21,1792,False
+a080da86b06a,Зв'язок та інтернет,zs_mini,Зв'язок та інтернет,0.99,True,gpt-5.4-mini,classify_v2,2291,1991,23,1792,True
+13bdd04c4970,Продукти,zs_mini,Продукти,0.99,True,gpt-5.4-mini,classify_v2,888,1991,19,1792,False
+6b2ae166efd2,Зв'язок та інтернет,zs_mini,Зв'язок та інтернет,0.99,True,gpt-5.4-mini,classify_v2,1275,1989,23,1792,True
+8cc89c580957,Перекази між особами,zs_mini,Перекази між особами,0.99,True,gpt-5.4-mini,classify_v2,949,1997,23,1792,True
+c1fe7eac05c0,Комунальні послуги,zs_mini,Комунальні послуги,0.99,True,gpt-5.4-mini,classify_v2,851,2010,22,1792,False
+122a55c99237,Кафе та ресторани,zs_mini,Кафе та ресторани,0.99,True,gpt-5.4-mini,classify_v2,1036,1994,22,1792,True
+0371c90b2163,Одяг і товари,zs_mini,Одяг і товари,0.98,True,gpt-5.4-mini,classify_v2,879,1997,20,1792,False
+66fee59df345,Одяг і товари,zs_mini,Одяг і товари,0.99,True,gpt-5.4-mini,classify_v2,1002,2003,20,1792,True
+7b06815bc9ca,Транспорт і пальне,zs_mini,Транспорт і пальне,0.99,True,gpt-5.4-mini,classify_v2,912,1994,21,1792,False
+b038a67bbda3,Продукти,zs_mini,Продукти,0.99,True,gpt-5.4-mini,classify_v2,1016,1992,19,1792,True
+312697f73f9f,Розваги та підписки,zs_mini,Розваги та підписки,0.99,True,gpt-5.4-mini,classify_v2,927,1989,24,1792,False
+c3651c4e1226,Кафе та ресторани,zs_mini,Кафе та ресторани,0.98,True,gpt-5.4-mini,classify_v2,886,1995,22,1792,False
+b97cc515dbd6,Кафе та ресторани,zs_mini,Кафе та ресторани,0.99,True,gpt-5.4-mini,classify_v2,1421,1991,22,1792,False
+97dc59b2aeee,Розваги та підписки,zs_mini,Розваги та підписки,0.99,True,gpt-5.4-mini,classify_v2,1074,1989,24,1792,True
+6921c03f18d9,Зарплата та доходи,zs_mini,Зарплата та доходи,0.88,True,gpt-5.4-mini,classify_v2,840,2014,23,1792,False
+e22fcd2ea4e8,Кафе та ресторани,zs_mini,Кафе та ресторани,0.99,True,gpt-5.4-mini,classify_v2,2477,1994,22,1792,True
+dc56f4759b2b,Продукти,zs_mini,Продукти,0.99,True,gpt-5.4-mini,classify_v2,1010,1991,19,1792,False
+56975caf42e3,Зарплата та доходи,zs_mini,Зарплата та доходи,0.99,True,gpt-5.4-mini,classify_v2,935,1998,23,1792,True
+e9b64e1cd2e5,Транспорт і пальне,zs_mini,Транспорт і пальне,0.99,True,gpt-5.4-mini,classify_v2,887,1994,21,1792,False
+63eadfb06440,Продукти,zs_mini,Продукти,0.99,True,gpt-5.4-mini,classify_v2,1226,1991,19,1792,True
+d9b79bbfc573,Перекази між особами,zs_mini,Перекази між особами,0.99,True,gpt-5.4-mini,classify_v2,1087,1997,23,1792,True
+13719fad873e,Продукти,zs_mini,Продукти,0.99,True,gpt-5.4-mini,classify_v2,901,1992,19,1792,False
+0f65b3983be1,Здоров'я та аптеки,zs_mini,Здоров'я та аптеки,0.99,True,gpt-5.4-mini,classify_v2,904,1993,24,1792,False
+ae056da91e2a,Кафе та ресторани,zs_mini,Кафе та ресторани,0.99,True,gpt-5.4-mini,classify_v2,1036,1994,22,1792,True
+065c48bfc86e,Розваги та підписки,zs_mini,Розваги та підписки,0.99,True,gpt-5.4-mini,classify_v2,1000,1989,24,1792,True
+a02f54794cba,Транспорт і пальне,zs_mini,Транспорт і пальне,0.99,True,gpt-5.4-mini,classify_v2,882,1991,21,1792,False
+53088c6fe092,Продукти,zs_mini,Продукти,0.99,True,gpt-5.4-mini,classify_v2,854,1991,19,1792,False
+e0930ed08ce6,Комунальні послуги,zs_mini,Комунальні послуги,0.99,True,gpt-5.4-mini,classify_v2,1198,1993,22,1792,True
+1b72e2d5c9b1,Здоров'я та аптеки,zs_mini,Здоров'я та аптеки,0.99,True,gpt-5.4-mini,classify_v2,1292,2017,24,1792,False
+dd6bd968dc24,Освіта,zs_mini,Освіта,0.98,True,gpt-5.4-mini,classify_v2,1043,2024,19,1792,False
+c5e645488a63,Інше,zs_mini,Інше,0.72,True,gpt-5.4-mini,classify_v2,1076,2017,19,1792,False
+278d6cd3712e,Кафе та ресторани,zs_mini,Кафе та ресторани,0.98,True,gpt-5.4-mini,classify_v2,917,1995,22,0,False
+43e5f47ed60f,Кафе та ресторани,zs_mini,Кафе та ресторани,0.99,True,gpt-5.4-mini,classify_v2,2321,1994,22,1792,True
+ef2916fa0de9,Транспорт і пальне,zs_mini,Транспорт і пальне,0.99,True,gpt-5.4-mini,classify_v2,930,1994,21,0,False
+783aaf415252,Перекази між особами,zs_mini,Перекази між особами,0.99,True,gpt-5.4-mini,classify_v2,1029,1997,23,1792,False
+53b577fdfa15,Продукти,zs_mini,Продукти,0.99,True,gpt-5.4-mini,classify_v2,981,1991,19,1792,False
+1d7964cbf60c,Здоров'я та аптеки,zs_mini,Здоров'я та аптеки,0.99,True,gpt-5.4-mini,classify_v2,900,1995,24,1792,False
+6869e1cecaec,Транспорт і пальне,zs_mini,Транспорт і пальне,0.99,True,gpt-5.4-mini,classify_v2,1035,1991,21,1792,False
+8a5d3516c071,Продукти,zs_mini,Продукти,0.99,True,gpt-5.4-mini,classify_v2,793,1992,19,1792,False
+0a9bda8d3bd4,Транспорт і пальне,zs_mini,Транспорт і пальне,0.99,True,gpt-5.4-mini,classify_v2,942,1991,21,1792,False
+0cc735c1e1bd,Зняття готівки,zs_mini,Зняття готівки,0.99,True,gpt-5.4-mini,classify_v2,879,2039,23,1792,False
+5b0f425d84b3,Кафе та ресторани,zs_mini,Кафе та ресторани,0.99,True,gpt-5.4-mini,classify_v2,1036,1994,22,1792,True
+9f6dfd2057af,Зняття готівки,zs_mini,Зняття готівки,0.99,True,gpt-5.4-mini,classify_v2,881,2039,23,1792,False
+0fc770a87f64,Продукти,zs_mini,Продукти,0.99,True,gpt-5.4-mini,classify_v2,823,1992,19,1792,False
+e84b9e00f703,Зняття готівки,zs_mini,Зняття готівки,0.99,True,gpt-5.4-mini,classify_v2,822,2008,23,1792,False
+9d70e1f382c4,Перекази між особами,zs_mini,Перекази між особами,0.99,True,gpt-5.4-mini,classify_v2,2305,1997,23,1792,True
+1a0ad93fb31f,Розваги та підписки,zs_mini,Розваги та підписки,0.99,True,gpt-5.4-mini,classify_v2,921,1989,24,1792,False
+23e80ccf8314,Інше,zs_mini,Перекази між особами,0.78,True,gpt-5.4-mini,classify_v2,896,2005,23,1792,True
+9963bb0f8fb8,Зарплата та доходи,zs_mini,Зарплата та доходи,0.98,True,gpt-5.4-mini,classify_v2,900,1998,23,1792,False
+1929864dc23d,Продукти,zs_mini,Продукти,0.99,True,gpt-5.4-mini,classify_v2,1161,1992,19,1792,False
+384da5e1184d,Розваги та підписки,zs_mini,Розваги та підписки,0.99,True,gpt-5.4-mini,classify_v2,1047,1989,24,1792,True
+b2f51735716e,Кафе та ресторани,zs_mini,Кафе та ресторани,0.99,True,gpt-5.4-mini,classify_v2,2477,1994,22,1792,True
+1639456f402c,Транспорт і пальне,zs_mini,Транспорт і пальне,0.99,True,gpt-5.4-mini,classify_v2,952,1991,21,1792,True
+eacd114fa467,Податки та збори,zs_mini,Податки та збори,0.99,True,gpt-5.4-mini,classify_v2,929,2002,22,1792,False
+aacde82db962,Перекази між особами,zs_mini,Перекази між особами,0.78,True,gpt-5.4-mini,classify_v2,720,2027,23,1792,False
+5d2379ecfbd2,Здоров'я та аптеки,zs_mini,Здоров'я та аптеки,0.99,True,gpt-5.4-mini,classify_v2,898,1995,24,1792,False
+c60498b65ffa,Продукти,zs_mini,Продукти,0.99,True,gpt-5.4-mini,classify_v2,870,1992,19,1792,False
+9bee32ce56d5,Зв'язок та інтернет,zs_mini,Зв'язок та інтернет,0.99,True,gpt-5.4-mini,classify_v2,1275,1989,23,1792,True
+a1baf74fe48f,Перекази між особами,zs_mini,Перекази між особами,0.99,True,gpt-5.4-mini,classify_v2,948,1997,23,1792,True
+df4466237f38,Кафе та ресторани,zs_mini,Кафе та ресторани,0.99,True,gpt-5.4-mini,classify_v2,2321,1994,22,1792,True
+bf8664416b7d,Одяг і товари,zs_mini,Одяг і товари,0.98,True,gpt-5.4-mini,classify_v2,1004,1989,20,1792,True
+d6ba383572b1,Транспорт і пальне,zs_mini,Транспорт і пальне,0.99,True,gpt-5.4-mini,classify_v2,866,1994,21,1792,True
+335c1f68d22a,Продукти,zs_mini,Продукти,0.99,True,gpt-5.4-mini,classify_v2,1021,1992,19,1792,False
+a3d86273bce8,Податки та збори,zs_mini,Податки та збори,0.99,True,gpt-5.4-mini,classify_v2,890,1995,22,1792,True
+d175a45603da,Транспорт і пальне,zs_mini,Транспорт і пальне,0.99,True,gpt-5.4-mini,classify_v2,1035,1991,21,1792,True
+1b3aa5307e7c,Кафе та ресторани,zs_mini,Кафе та ресторани,0.99,True,gpt-5.4-mini,classify_v2,2477,1994,22,1792,True
+526a94fba957,Продукти,zs_mini,Продукти,0.99,True,gpt-5.4-mini,classify_v2,894,1991,19,1792,False
+39807eb0f93f,Зарплата та доходи,zs_mini,Зарплата та доходи,0.99,True,gpt-5.4-mini,classify_v2,1083,1998,23,1792,True
+705e4e999014,Транспорт і пальне,zs_mini,Транспорт і пальне,0.99,True,gpt-5.4-mini,classify_v2,1387,1994,21,1792,False
+598cb0a816c6,Перекази між особами,zs_mini,Перекази між особами,0.99,True,gpt-5.4-mini,classify_v2,914,1997,23,1792,False
+85d0d6f23750,Податки та збори,zs_mini,Податки та збори,0.99,True,gpt-5.4-mini,classify_v2,844,1996,22,1792,False
+f932cf4ad40c,Продукти,zs_mini,Продукти,0.99,True,gpt-5.4-mini,classify_v2,822,1992,19,1792,False
+fb054a2bb5d5,Здоров'я та аптеки,zs_mini,Здоров'я та аптеки,0.99,True,gpt-5.4-mini,classify_v2,911,1993,24,1792,False
+b33fb8916085,Кафе та ресторани,zs_mini,Кафе та ресторани,0.99,True,gpt-5.4-mini,classify_v2,2321,1994,22,1792,True
+6d9d3625ea14,Розваги та підписки,zs_mini,Розваги та підписки,0.99,True,gpt-5.4-mini,classify_v2,1000,1989,24,1792,True
+43089851b8dc,Транспорт і пальне,zs_mini,Транспорт і пальне,0.99,True,gpt-5.4-mini,classify_v2,882,1991,21,1792,True
+ba971f14ac36,Транспорт і пальне,zs_mini,Транспорт і пальне,0.99,True,gpt-5.4-mini,classify_v2,942,1991,21,1792,True
+d997b2e766c5,Продукти,zs_mini,Продукти,0.99,True,gpt-5.4-mini,classify_v2,792,1991,19,1792,False
+5ef533ab9013,Комунальні послуги,zs_mini,Комунальні послуги,0.99,True,gpt-5.4-mini,classify_v2,1198,1993,22,1792,True
+a594a2f50cfb,Кафе та ресторани,zs_mini,Кафе та ресторани,0.99,True,gpt-5.4-mini,classify_v2,2477,1994,22,1792,True
+ed409b1f9266,Продукти,zs_mini,Продукти,0.99,True,gpt-5.4-mini,classify_v2,922,1992,19,1792,True
+be04470a9001,Комунальні послуги,zs_mini,Зв'язок та інтернет,0.72,True,gpt-5.4-mini,classify_v2,968,2008,23,0,False
+142e48f6b067,Транспорт і пальне,zs_mini,Транспорт і пальне,0.99,True,gpt-5.4-mini,classify_v2,979,1994,21,1792,False
+8bbfd2a1bebb,Перекази між особами,zs_mini,Перекази між особами,0.99,True,gpt-5.4-mini,classify_v2,2305,1997,23,1792,True
+291c82fcb060,Продукти,zs_mini,Продукти,0.99,True,gpt-5.4-mini,classify_v2,2434,1991,19,1792,True
+397ab3bafaa0,Зняття готівки,zs_mini,Зняття готівки,0.99,True,gpt-5.4-mini,classify_v2,949,2028,23,1792,False
+b8331b066351,Продукти,zs_mini,Продукти,0.99,True,gpt-5.4-mini,classify_v2,856,1992,19,1792,False
+4a81085e8ac1,Кафе та ресторани,zs_mini,Кафе та ресторани,0.99,True,gpt-5.4-mini,classify_v2,2321,1994,22,1792,True
+41fb1d0dd971,Кафе та ресторани,zs_mini,Кафе та ресторани,0.99,True,gpt-5.4-mini,classify_v2,848,2006,22,1792,False
+ba19c511fdb5,Продукти,zs_mini,Продукти,0.99,True,gpt-5.4-mini,classify_v2,755,1992,19,1792,False
+732c5a2e19fe,Комунальні послуги,zs_mini,Комунальні послуги,0.99,True,gpt-5.4-mini,classify_v2,911,1993,22,1792,False
+86026c76ff06,Інше,zs_mini,Перекази між особами,0.78,True,gpt-5.4-mini,classify_v2,940,2005,23,1792,True
+f68bc1e8912b,Перекази між особами,zs_mini,Перекази між особами,0.99,True,gpt-5.4-mini,classify_v2,1029,1997,23,1792,True
+15d2155edf79,Податки та збори,zs_mini,Податки та збори,0.99,True,gpt-5.4-mini,classify_v2,1044,2008,22,0,False
+b59c0e72397c,Зарплата та доходи,zs_mini,Зарплата та доходи,0.88,True,gpt-5.4-mini,classify_v2,854,2009,23,1792,False
+be0d45bcc7cb,Освіта,zs_mini,Освіта,0.98,True,gpt-5.4-mini,classify_v2,850,2047,19,1792,False
+3326bc228d0c,Зняття готівки,zs_mini,Зняття готівки,0.99,True,gpt-5.4-mini,classify_v2,910,2017,23,1792,False
+4f6bcbf27755,Зв'язок та інтернет,zs_mini,Зв'язок та інтернет,0.99,True,gpt-5.4-mini,classify_v2,1467,1991,23,1792,True
+a64cbca495dc,Перекази між особами,zs_mini,Перекази між особами,0.78,True,gpt-5.4-mini,classify_v2,913,2039,23,1792,False
+02716eddb2cf,Розваги та підписки,zs_mini,Розваги та підписки,0.99,True,gpt-5.4-mini,classify_v2,927,1989,24,1792,True
+4fd922835928,Кафе та ресторани,zs_mini,Кафе та ресторани,0.98,True,gpt-5.4-mini,classify_v2,2222,1995,22,0,True
+28f7808fd3f8,Розваги та підписки,zs_mini,Розваги та підписки,0.99,True,gpt-5.4-mini,classify_v2,1000,1989,24,1792,True
+f6a3f381ad1e,Кафе та ресторани,zs_mini,Кафе та ресторани,0.98,True,gpt-5.4-mini,classify_v2,856,1995,22,1792,False
+77aaa0e5ef47,Розваги та підписки,zs_mini,Розваги та підписки,0.99,True,gpt-5.4-mini,classify_v2,1074,1989,24,1792,True
+39b4b5aa255f,Освіта,zs_mini,Освіта,0.98,True,gpt-5.4-mini,classify_v2,821,2005,19,1792,False
+bb124ee6618e,Перекази між особами,zs_mini,Перекази між особами,0.78,True,gpt-5.4-mini,classify_v2,811,2018,23,0,False
+3a4630349e97,Одяг і товари,zs_mini,Одяг і товари,0.99,True,gpt-5.4-mini,classify_v2,937,2002,20,1792,False
+de82c3a98199,Розваги та підписки,zs_mini,Розваги та підписки,0.99,True,gpt-5.4-mini,classify_v2,927,1989,24,1792,True
+c5d6ef4b59e8,Кафе та ресторани,zs_mini,Кафе та ресторани,0.99,True,gpt-5.4-mini,classify_v2,892,2008,22,1792,False
+7ab0c09d1639,Здоров'я та аптеки,zs_mini,Здоров'я та аптеки,0.99,True,gpt-5.4-mini,classify_v2,1133,2003,24,0,False
+99be2f8efc4f,Одяг і товари,zs_mini,Одяг і товари,0.99,True,gpt-5.4-mini,classify_v2,1021,1990,20,1792,True
+97c21bc88921,Зняття готівки,zs_mini,Зняття готівки,0.99,True,gpt-5.4-mini,classify_v2,823,2036,23,1792,False
+ce21bebeffb2,Комунальні послуги,zs_mini,Комунальні послуги,0.99,True,gpt-5.4-mini,classify_v2,1712,1994,22,1792,True
+68dc7083f446,Податки та збори,zs_mini,Податки та збори,0.99,True,gpt-5.4-mini,classify_v2,825,2015,22,1792,False
+906bcc2a03e1,Комунальні послуги,zs_mini,Комунальні послуги,0.99,True,gpt-5.4-mini,classify_v2,800,1993,22,1792,True
+41a4e21d20d6,Зняття готівки,zs_mini,Зняття готівки,0.99,True,gpt-5.4-mini,classify_v2,981,2043,23,0,False
+2136c889894e,Перекази між особами,zs_mini,Перекази між особами,0.78,True,gpt-5.4-mini,classify_v2,898,2032,23,0,False
+4a798b527fba,Здоров'я та аптеки,zs_mini,Здоров'я та аптеки,0.99,True,gpt-5.4-mini,classify_v2,810,1995,24,1792,True
+aa0263795f50,Освіта,zs_mini,Освіта,0.98,True,gpt-5.4-mini,classify_v2,753,2026,19,1792,False
+430bf343ae6f,Продукти,zs_mini,Продукти,0.99,True,gpt-5.4-mini,classify_v2,1226,1991,19,1792,True
+3a3d19ce370a,Освіта,zs_mini,Освіта,0.97,True,gpt-5.4-mini,classify_v2,800,2035,19,0,False
+bbc8e2a59a78,Зв'язок та інтернет,zs_mini,Зв'язок та інтернет,0.99,True,gpt-5.4-mini,classify_v2,993,2016,23,0,False
+58a4823ebbcc,Транспорт і пальне,zs_mini,Транспорт і пальне,0.99,True,gpt-5.4-mini,classify_v2,797,1991,21,1792,False
+fa06a8e19c7e,Розваги та підписки,zs_mini,Розваги та підписки,0.99,True,gpt-5.4-mini,classify_v2,921,1989,24,1792,True
+d129c3720d1c,Здоров'я та аптеки,zs_mini,Здоров'я та аптеки,0.99,True,gpt-5.4-mini,classify_v2,900,1995,24,1792,True
+6d133e0a80b4,Податки та збори,zs_mini,Податки та збори,0.99,True,gpt-5.4-mini,classify_v2,878,2001,22,1792,False
+604b2fd46a7a,Інше,zs_mini,Інше,0.91,True,gpt-5.4-mini,classify_v2,915,1999,19,1792,False
+6e31b2188acd,Інше,zs_mini,Одяг і товари,0.72,True,gpt-5.4-mini,classify_v2,998,2001,20,1792,True
+4722d9789b8a,Одяг і товари,zs_mini,Одяг і товари,0.98,True,gpt-5.4-mini,classify_v2,923,1989,20,1792,False
+d000bef3beb9,Продукти,zs_mini,Продукти,0.99,True,gpt-5.4-mini,classify_v2,896,1991,19,1792,False
+e556ae3b6736,Здоров'я та аптеки,zs_mini,Здоров'я та аптеки,0.99,True,gpt-5.4-mini,classify_v2,895,2012,24,1792,False
+90c90ed63b2d,Перекази між особами,zs_mini,Перекази між особами,0.72,True,gpt-5.4-mini,classify_v2,1005,2043,23,1792,False
+50685430c0b1,Одяг і товари,zs_mini,Одяг і товари,0.99,True,gpt-5.4-mini,classify_v2,673,1990,20,1792,False
+3e4f10c74f80,Інше,zs_mini,Інше,0.72,True,gpt-5.4-mini,classify_v2,901,1999,19,0,False
+1f58b054fa23,Розваги та підписки,zs_mini,Розваги та підписки,0.99,True,gpt-5.4-mini,classify_v2,879,1989,24,1792,False
+0e85e8b9cf42,Розваги та підписки,zs_mini,Розваги та підписки,0.99,True,gpt-5.4-mini,classify_v2,989,1989,24,1792,False
+07724fcaf9cb,Податки та збори,zs_mini,Податки та збори,0.99,True,gpt-5.4-mini,classify_v2,890,1995,22,1792,True
+8c9ce0abe142,Зв'язок та інтернет,zs_mini,Зв'язок та інтернет,0.99,True,gpt-5.4-mini,classify_v2,847,2008,23,1792,False
+eb687f970350,Інше,zs_mini,Інше,0.95,True,gpt-5.4-mini,classify_v2,837,2008,19,1792,False
+46111fe046d2,Зв'язок та інтернет,zs_mini,Зв'язок та інтернет,0.99,True,gpt-5.4-mini,classify_v2,924,2018,23,1792,True
+028cda726887,Зарплата та доходи,zs_mini,Зарплата та доходи,0.97,True,gpt-5.4-mini,classify_v2,828,2027,23,1792,False
+1c1e981d721b,Транспорт і пальне,zs_mini,Транспорт і пальне,0.99,True,gpt-5.4-mini,classify_v2,1524,1991,21,1792,False
+40bc680f1b09,Податки та збори,zs_mini,Податки та збори,0.99,True,gpt-5.4-mini,classify_v2,892,1995,22,1792,False
+2ba320305ec5,Комунальні послуги,zs_mini,Комунальні послуги,0.99,True,gpt-5.4-mini,classify_v2,1712,1994,22,1792,True
+10b206f9a6dc,Інше,zs_mini,Одяг і товари,0.91,True,gpt-5.4-mini,classify_v2,1189,2020,20,1792,False
+3981f06f4897,Зв'язок та інтернет,zs_mini,Зв'язок та інтернет,0.99,True,gpt-5.4-mini,classify_v2,1043,1991,23,1792,False
+5ecec1e570aa,Здоров'я та аптеки,zs_mini,Здоров'я та аптеки,0.99,True,gpt-5.4-mini,classify_v2,908,1995,24,1792,False
+47e9f65e057a,Освіта,zs_mini,Освіта,0.99,True,gpt-5.4-mini,classify_v2,840,2001,19,1792,False
+3606cfa1d6bb,Розваги та підписки,zs_mini,Розваги та підписки,0.99,True,gpt-5.4-mini,classify_v2,921,1989,24,1792,True
+7c10d4504811,Одяг і товари,zs_mini,Одяг і товари,0.99,True,gpt-5.4-mini,classify_v2,958,1989,20,1792,False
+6703ac2a735a,Кафе та ресторани,zs_mini,Кафе та ресторани,0.99,True,gpt-5.4-mini,classify_v2,1079,1991,22,1792,True
+f3219ee76822,Зв'язок та інтернет,zs_mini,Зв'язок та інтернет,0.99,True,gpt-5.4-mini,classify_v2,876,1991,23,1792,False
+235c067a0dc2,Перекази між особами,zs_mini,Інше,0.78,True,gpt-5.4-mini,classify_v2,937,2016,19,1792,False

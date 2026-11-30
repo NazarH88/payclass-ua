@@ -1,0 +1,36 @@
+# --- Секрети: ключ API ніколи не потрапляє в git ---
+.env
+.env.*
+!.env.example
+
+# --- Сирі (неперсоналізовані) виписки — лише локально ---
+data/raw/
+!data/raw/.gitkeep
+
+# --- Кеш відповідей API та логи (можуть містити фрагменти даних) ---
+cache/
+logs/
+*.sqlite
+*.sqlite3
+*.db
+
+# --- Python ---
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# --- Streamlit ---
+.streamlit/secrets.toml
+
+# --- ОС / IDE ---
+.DS_Store
+.idea/
+.vscode/
+
+# --- Копії сирих виписок у корені проєкту — не комітимо ---
+/*.csv
+/*.xlsx

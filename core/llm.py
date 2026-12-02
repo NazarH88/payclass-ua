@@ -131,6 +131,22 @@ def get_cache() -> ApiCache:
     return ApiCache(ROOT / load_settings()["paths"]["cache_db"])
 
 
+def build_request(tx: dict, model: str, pv: str, examples: list[dict] | None = None,
+                  fewshot: list[dict] | None = None) -> tuple[str, str, str]:
+    """Системний промпт, повідомлення користувача і ключ кешу для одного запиту."""
+    system = build_system_prompt(pv) + (build_fewshot_block(fewshot) if fewshot else "")
+    user = build_user_message(tx, examples)
+    return system, user, make_key(model, pv, system + "\n" + user)
+
+
+def is_cached(tx: dict, model: str | None = None, prompt_version: str | None = None,
+              examples: list[dict] | None = None, fewshot: list[dict] | None = None) -> bool:
+    """Чи є відповідь у кеші (для оцінки кількості нових запитів ДО прогону)."""
+    model = model or load_settings()["models"]["primary"]
+    pv = prompt_version or default_prompt_version()
+    return get_cache().get(build_request(tx, model, pv, examples, fewshot)[2]) is not None
+
+
 def classify(tx: dict, model: str | None = None, prompt_version: str | None = None,
              examples: list[dict] | None = None, fewshot: list[dict] | None = None) -> dict:
     """Класифікує одну транзакцію. Повертає категорію, впевненість і службові метрики.
@@ -138,9 +154,7 @@ def classify(tx: dict, model: str | None = None, prompt_version: str | None = No
     settings = load_settings()
     model = model or settings["models"]["primary"]
     pv = prompt_version or default_prompt_version()
-    system = build_system_prompt(pv) + (build_fewshot_block(fewshot) if fewshot else "")
-    user = build_user_message(tx, examples)
-    key = make_key(model, pv, system + "\n" + user)
+    system, user, key = build_request(tx, model, pv, examples, fewshot)
 
     cached = get_cache().get(key)
     if cached is not None:

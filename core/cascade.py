@@ -50,6 +50,11 @@ class Cascade:
         self.model = s["models"]["primary"]
         X, _ = embed_texts(tx_to_embed_text_plain(train).tolist())
         self.l2 = EmbeddingClassifier(C=s["cascade"]["l2_C"]).fit(X, train)
+        # «Текстова» модель (лише опис + знак суми, без MCC) — для перевірки узгодженості MCC з описом
+        self.text_clf = EmbeddingClassifier(C=s["cascade"]["l2_C"], use_mcc=False).fit(X, train)
+        gate = s["cascade"].get("mcc_gate") or {}
+        self.gamma = gate.get("gamma")          # None — перевірку вимкнено
+        self.gate_l2 = gate.get("apply_to_l2", False)
         self.store = ExampleStore(train)
 
     # ---------- компоненти ----------
@@ -61,14 +66,26 @@ class Cascade:
         out["l1_category"], out["l1_rule"] = rules["category"], rules["rule_id"]
         X, _ = embed_texts(tx_to_embed_text_plain(df).tolist())
         out["l2_category"], out["l2_conf"] = self.l2.predict(X, df)
+        out["text_category"], out["text_conf"] = self.text_clf.predict(X, df)
         return out
+
+    def rag_examples(self, df: pd.DataFrame) -> list[list[dict]]:
+        """k найближчих розмічених прикладів для кожної транзакції (з бонусом за однаковий MCC)."""
+        X, _ = embed_texts(tx_to_embed_text_plain(df).tolist())
+        return self.store.nearest(X, self.k, df["mcc"].tolist(), self.mcc_boost)
+
+    def count_uncached(self, df: pd.DataFrame, mask: np.ndarray | None = None) -> int:
+        """Скільки запитів рівня 3 НЕ має відповіді в кеші, тобто буде оплачено."""
+        from core.llm import is_cached
+        sub = df if mask is None else df[np.asarray(mask)]
+        examples = self.rag_examples(sub)
+        return sum(not is_cached(tx, self.model, examples=ex) for tx, ex in zip(sub.to_dict("records"), examples))
 
     def level3(self, df: pd.DataFrame, mask: np.ndarray | None = None, workers: int = 8) -> pd.DataFrame:
         """Відповіді LLM + RAG лише для транзакцій з mask (за замовчуванням — для всіх)."""
         mask = np.ones(len(df), bool) if mask is None else np.asarray(mask)
         sub = df[mask]
-        X, _ = embed_texts(tx_to_embed_text_plain(sub).tolist())
-        examples = self.store.nearest(X, self.k, sub["mcc"].tolist(), self.mcc_boost)
+        examples = self.rag_examples(sub)
         records = sub.to_dict("records")
         with ThreadPoolExecutor(max_workers=workers) as pool:
             res = list(pool.map(lambda i: classify(records[i], self.model, examples=examples[i]),
@@ -86,12 +103,29 @@ class Cascade:
     # ---------- рішення ----------
 
     @staticmethod
-    def apply_thresholds(comp: pd.DataFrame, tau2: float, tau3: float) -> pd.DataFrame:
+    def accept12(comp: pd.DataFrame, tau2: float, gamma: float | None = None,
+                 gate_l2: bool = False) -> tuple[pd.Series, pd.Series]:
+        """Чи приймаються відповіді рівнів 1 і 2.
+        Перевірка узгодженості (gamma): MCC-правило рівня 1 (і, за gate_l2, рівень 2) відхиляється,
+        якщо «текстова» модель БЕЗ MCC з впевненістю ≥ gamma пропонує іншу категорію —
+        ознака того, що MCC неправильний. Тоді транзакція йде далі каскадом."""
+        l1_ok = comp["l1_category"].notna()
+        l2_ok = comp["l2_conf"] >= tau2
+        if gamma is not None and "text_category" in comp:
+            strong = comp["text_conf"] >= gamma
+            is_mcc_rule = comp["l1_rule"].fillna("").str.startswith("mcc_")
+            l1_ok &= ~(is_mcc_rule & strong & (comp["text_category"] != comp["l1_category"]))
+            if gate_l2:
+                l2_ok &= ~(strong & (comp["text_category"] != comp["l2_category"]))
+        return l1_ok, l2_ok
+
+    @staticmethod
+    def apply_thresholds(comp: pd.DataFrame, tau2: float, tau3: float, gamma: float | None = None,
+                         gate_l2: bool = False) -> pd.DataFrame:
         """Маршрутизація за порогами. comp — компоненти рівнів 1–3 для всіх транзакцій."""
+        l1_ok, l2_ok = Cascade.accept12(comp, tau2, gamma, gate_l2)
         level = np.select(
-            [comp["l1_category"].notna(),
-             comp["l2_conf"] >= tau2,
-             comp["l3_conf"].astype(float) >= tau3],
+            [l1_ok, l2_ok, comp["l3_conf"].astype(float) >= tau3],
             [1, 2, 3], default=4)
         category = np.select(
             [level == 1, level == 2],
@@ -105,13 +139,13 @@ class Cascade:
         """Крок 1 робочого режиму: рівні 1–2 і маска транзакцій, яким потрібна LLM
         (дає змогу показати оцінку вартості ДО запитів до API)."""
         comp = self.level12(df)
-        need_llm = (comp["l1_category"].isna() & (comp["l2_conf"] < self.tau2)).to_numpy()
-        return comp, need_llm
+        l1_ok, l2_ok = self.accept12(comp, self.tau2, self.gamma, self.gate_l2)
+        return comp, (~(l1_ok | l2_ok)).to_numpy()
 
     def finish(self, df: pd.DataFrame, comp: pd.DataFrame, need_llm: np.ndarray) -> pd.DataFrame:
         """Крок 2: LLM лише для need_llm, потім маршрутизація за порогами."""
         comp = comp.join(self.level3(df, need_llm))
-        out = self.apply_thresholds(comp, self.tau2, self.tau3)
+        out = self.apply_thresholds(comp, self.tau2, self.tau3, self.gamma, self.gate_l2)
         out["model"] = np.where(out["level"] >= 3, self.model, None)
         out["prompt_version"] = np.where(out["level"] >= 3, default_prompt_version(), None)
         out["latency_ms"] = comp["l3_latency_ms"]

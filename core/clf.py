@@ -58,19 +58,23 @@ class EmbeddingClassifier:
     """LogReg на [нормалізований ембединг ⊕ one-hot MCC ⊕ знак суми] + калібрування (sigmoid, 5 фолдів).
     use_tabular=False — лише ембединг (для абляції)."""
 
-    def __init__(self, C: float = 10.0, calibrate: bool = True, use_tabular: bool = True) -> None:
+    def __init__(self, C: float = 10.0, calibrate: bool = True, use_tabular: bool = True,
+                 use_mcc: bool = True) -> None:
         base = LogisticRegression(C=C, max_iter=3000, class_weight="balanced")
         self.model = CalibratedClassifierCV(base, method="sigmoid", cv=5) if calibrate else base
         self.use_tabular = use_tabular
+        self.use_mcc = use_mcc  # False — «текстова» модель: опис + знак суми, без MCC (для перевірки узгодженості)
         self.onehot = OneHotEncoder(handle_unknown="ignore")  # MCC, яких не було в train → нулі
 
     def _features(self, X: np.ndarray, df: pd.DataFrame, fit: bool = False) -> np.ndarray:
         X = normalize(X)
         if not self.use_tabular:
             return X
+        sign = (df["amount"].to_numpy() > 0).astype(float)[:, None]
+        if not self.use_mcc:
+            return np.hstack([X, sign])
         mcc = df[["mcc"]].fillna(-1)
         oh = (self.onehot.fit_transform(mcc) if fit else self.onehot.transform(mcc)).toarray()
-        sign = (df["amount"].to_numpy() > 0).astype(float)[:, None]
         return np.hstack([X, oh, sign])
 
     def fit(self, X: np.ndarray, df: pd.DataFrame) -> "EmbeddingClassifier":

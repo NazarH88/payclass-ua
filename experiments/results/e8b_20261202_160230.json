@@ -1,0 +1,168 @@
+{
+  "date": "20261202_160230",
+  "gamma": 0.2,
+  "gate_l2": true,
+  "tol": 0.005,
+  "tau2": 0.6,
+  "tau3": 0.75,
+  "val_settings": [
+    [
+      "clean",
+      0.0
+    ],
+    [
+      "wrong",
+      0.1
+    ],
+    [
+      "wrong",
+      0.25
+    ],
+    [
+      "wrong",
+      0.5
+    ],
+    [
+      "missing",
+      0.5
+    ]
+  ],
+  "results_test": [
+    {
+      "kind": "clean",
+      "p": 0.0,
+      "base_macro_f1": 0.9868,
+      "gated_macro_f1": 0.98,
+      "llm_only_macro_f1": 0.9694,
+      "base_llm_share": 0.0297,
+      "gated_llm_share": 0.2342,
+      "gated_share_l4": 0.0297,
+      "gated_acc_auto": 1.0,
+      "p_vs_llm_only": 0.5,
+      "only_gated_vs_llm": 2,
+      "only_llm_vs_gated": 0,
+      "p_vs_base": 1.0,
+      "only_gated_vs_base": 0,
+      "only_base_vs_gated": 1
+    },
+    {
+      "kind": "missing",
+      "p": 0.1,
+      "base_macro_f1": 0.9772,
+      "gated_macro_f1": 0.9703,
+      "llm_only_macro_f1": 0.96,
+      "base_llm_share": 0.1004,
+      "gated_llm_share": 0.29,
+      "gated_share_l4": 0.0558,
+      "gated_acc_auto": 1.0,
+      "p_vs_llm_only": 0.5,
+      "only_gated_vs_llm": 2,
+      "only_llm_vs_gated": 0,
+      "p_vs_base": 1.0,
+      "only_gated_vs_base": 0,
+      "only_base_vs_gated": 1
+    },
+    {
+      "kind": "missing",
+      "p": 0.25,
+      "base_macro_f1": 0.9604,
+      "gated_macro_f1": 0.953,
+      "llm_only_macro_f1": 0.9477,
+      "base_llm_share": 0.2193,
+      "gated_llm_share": 0.3903,
+      "gated_share_l4": 0.1115,
+      "gated_acc_auto": 1.0,
+      "p_vs_llm_only": 1.0,
+      "only_gated_vs_llm": 1,
+      "only_llm_vs_gated": 0,
+      "p_vs_base": 1.0,
+      "only_gated_vs_base": 0,
+      "only_base_vs_gated": 1
+    },
+    {
+      "kind": "missing",
+      "p": 0.5,
+      "base_macro_f1": 0.9256,
+      "gated_macro_f1": 0.9178,
+      "llm_only_macro_f1": 0.9075,
+      "base_llm_share": 0.4238,
+      "gated_llm_share": 0.5242,
+      "gated_share_l4": 0.2268,
+      "gated_acc_auto": 1.0,
+      "p_vs_llm_only": 0.5,
+      "only_gated_vs_llm": 2,
+      "only_llm_vs_gated": 0,
+      "p_vs_base": 1.0,
+      "only_gated_vs_base": 0,
+      "only_base_vs_gated": 1
+    },
+    {
+      "kind": "missing",
+      "p": 1.0,
+      "base_macro_f1": 0.8984,
+      "gated_macro_f1": 0.8984,
+      "llm_only_macro_f1": 0.8921,
+      "base_llm_share": 0.7732,
+      "gated_llm_share": 0.7807,
+      "gated_share_l4": 0.3978,
+      "gated_acc_auto": 1.0,
+      "p_vs_llm_only": 0.5,
+      "only_gated_vs_llm": 2,
+      "only_llm_vs_gated": 0,
+      "p_vs_base": 1.0,
+      "only_gated_vs_base": 0,
+      "only_base_vs_gated": 0
+    },
+    {
+      "kind": "wrong",
+      "p": 0.1,
+      "base_macro_f1": 0.927,
+      "gated_macro_f1": 0.9255,
+      "llm_only_macro_f1": 0.9092,
+      "base_llm_share": 0.052,
+      "gated_llm_share": 0.2862,
+      "gated_share_l4": 0.0743,
+      "gated_acc_auto": 0.9759,
+      "p_vs_llm_only": 0.25,
+      "only_gated_vs_llm": 3,
+      "only_llm_vs_gated": 0,
+      "p_vs_base": 1.0,
+      "only_gated_vs_base": 2,
+      "only_base_vs_gated": 1
+    },
+    {
+      "kind": "wrong",
+      "p": 0.25,
+      "base_macro_f1": 0.7991,
+      "gated_macro_f1": 0.822,
+      "llm_only_macro_f1": 0.7856,
+      "base_llm_share": 0.0781,
+      "gated_llm_share": 0.3643,
+      "gated_share_l4": 0.119,
+      "gated_acc_auto": 0.9241,
+      "p_vs_llm_only": 0.0391,
+      "only_gated_vs_llm": 8,
+      "only_llm_vs_gated": 1,
+      "p_vs_base": 0.0215,
+      "only_gated_vs_base": 9,
+      "only_base_vs_gated": 1
+    },
+    {
+      "kind": "wrong",
+      "p": 0.5,
+      "base_macro_f1": 0.6288,
+      "gated_macro_f1": 0.6928,
+      "llm_only_macro_f1": 0.6475,
+      "base_llm_share": 0.1227,
+      "gated_llm_share": 0.4833,
+      "gated_share_l4": 0.2677,
+      "gated_acc_auto": 0.8477,
+      "p_vs_llm_only": 0.0063,
+      "only_gated_vs_llm": 11,
+      "only_llm_vs_gated": 1,
+      "p_vs_base": 0.0,
+      "only_gated_vs_base": 27,
+      "only_base_vs_gated": 1
+    }
+  ]
+}

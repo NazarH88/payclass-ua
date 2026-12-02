@@ -281,6 +281,42 @@ def main() -> None:
            t8.assign(Заповнено=t8["Заповнено"].map(ua_pct), Точність=t8["Точність"].map(ua)).to_markdown(index=False),
            f"\nУсі п'ять полів правильні: {ua(allok)}.\n"]
 
+    # ===== Таблиця 9: E8 — стійкість до шуму MCC =====
+    e8 = pd.read_csv(latest("e8_mcc_noise_2*.csv"))
+    kind_ua = {"clean": "без шуму", "missing": "MCC відсутній", "wrong": "MCC неправильний"}
+    e8.to_csv(TAB / "t9_e8_mcc_noise.csv", index=False)
+    md += ["## Таблиця 9. E8: стійкість до відсутніх і неправильних MCC (test, пороги з E5 без змін)\n",
+           pd.DataFrame({
+               "Шум": e8["kind"].map(kind_ua),
+               "Частка тр.": e8["p"].map(lambda v: "—" if v == 0 else ua_pct(v, 0)),
+               "macro-F1 каскаду": e8["cascade_macro_f1"].map(ua),
+               "macro-F1 LLM-only": e8["llm_only_macro_f1"].map(ua),
+               "Мак-Немар, p": e8["mcnemar_p"].map(lambda v: ua(v)),
+               "До LLM": e8["llm_share"].map(ua_pct),
+               "До експерта": e8["share_l4"].map(ua_pct),
+               "Точність автоматичних": e8["acc_auto"].map(ua),
+           }).to_markdown(index=False), "\n"]
+
+    # ===== Таблиця 10: E8b — перевірка узгодженості MCC з описом =====
+    e8b = pd.read_csv(latest("e8b_test_2*.csv"))
+    e8b_cfg = json.load(open(latest("e8b_2*.json"), encoding="utf-8"))
+    e8b.to_csv(TAB / "t10_e8b_mcc_gate.csv", index=False)
+    md += [f"## Таблиця 10. E8b: каскад з перевіркою узгодженості MCC з описом (γ = {ua(e8b_cfg['gamma'], 1)}, "
+           "рівні 1–2; обрано на зашумленій валідаційній вибірці), test\n",
+           pd.DataFrame({
+               "Шум": e8b["kind"].map(kind_ua),
+               "Частка тр.": e8b["p"].map(lambda v: "—" if v == 0 else ua_pct(v, 0)),
+               "macro-F1: базовий каскад": e8b["base_macro_f1"].map(ua),
+               "macro-F1: з перевіркою": e8b["gated_macro_f1"].map(ua),
+               "macro-F1: LLM-only": e8b["llm_only_macro_f1"].map(ua),
+               "До LLM: база → з перевіркою": [f"{ua_pct(a)} → {ua_pct(b)}" for a, b in
+                                              zip(e8b["base_llm_share"], e8b["gated_llm_share"])],
+               "p (з перевіркою vs LLM-only)": e8b["p_vs_llm_only"].map(lambda v: "< 0,001" if v < 0.001 else ua(v)),
+               "p (з перевіркою vs база)": e8b["p_vs_base"].map(lambda v: "< 0,001" if v < 0.001 else ua(v)),
+           }).to_markdown(index=False),
+           "\nПеревірка вимкнена за замовчуванням: на чистих даних вона збільшує частку звернень до LLM; "
+           "її варто вмикати для джерел з ненадійними MCC.\n"]
+
     (RES / "tables.md").write_text("\n".join(md), encoding="utf-8")
     print("Таблиці:", TAB, "та", RES / "tables.md")
 
@@ -435,6 +471,42 @@ def main() -> None:
     ax.xaxis.set_major_formatter(COMMA)
     ax.set_xlabel("Точність (n = 120)")
     save(fig, "fig10_e7_fields")
+
+    # Рис. 11 — E8: стійкість до шуму MCC
+    fig, axes = plt.subplots(1, 2, figsize=(11, 4.2), sharex=True)
+    for kind, color, label in [("missing", "#3B82F6", "MCC відсутній"), ("wrong", "#EF4444", "MCC неправильний")]:
+        d = pd.concat([e8[e8.kind == "clean"], e8[e8.kind == kind]]).sort_values("p")
+        axes[0].plot(d["p"], d["cascade_macro_f1"], "-o", color=color, label=f"каскад · {label}")
+        axes[0].plot(d["p"], d["llm_only_macro_f1"], "--s", color=color, alpha=.55, label=f"LLM-only · {label}")
+        axes[1].plot(d["p"], d["llm_share"], "-o", color=color, label=f"до LLM · {label}")
+        axes[1].plot(d["p"], d["share_l4"], ":^", color=color, alpha=.7, label=f"до експерта · {label}")
+    axes[0].set_ylabel("macro-F1 (test)")
+    axes[1].set_ylabel("Частка транзакцій")
+    axes[0].yaxis.set_major_formatter(COMMA)
+    axes[1].yaxis.set_major_formatter(PCT)
+    for ax in axes:
+        ax.set_xlabel("Частка транзакцій із зіпсованим MCC")
+        ax.xaxis.set_major_formatter(PCT)
+        ax.legend(fontsize=9, loc="best")
+    save(fig, "fig11_e8_mcc_noise")
+
+    # Рис. 12 — E8b: перевірка узгодженості при неправильних MCC
+    d = pd.concat([e8b[e8b.kind == "clean"], e8b[e8b.kind == "wrong"]]).sort_values("p")
+    fig, axes = plt.subplots(1, 2, figsize=(11, 4.2), sharex=True)
+    axes[0].plot(d["p"], d["base_macro_f1"], "-o", color="#94A3B8", label="базовий каскад")
+    axes[0].plot(d["p"], d["gated_macro_f1"], "-o", color="#DB2777", label="каскад з перевіркою MCC")
+    axes[0].plot(d["p"], d["llm_only_macro_f1"], "--s", color="#8B5CF6", label="LLM-only")
+    axes[0].set_ylabel("macro-F1 (test)")
+    axes[0].yaxis.set_major_formatter(COMMA)
+    axes[1].plot(d["p"], d["base_llm_share"], "-o", color="#94A3B8", label="базовий каскад")
+    axes[1].plot(d["p"], d["gated_llm_share"], "-o", color="#DB2777", label="каскад з перевіркою MCC")
+    axes[1].set_ylabel("Частка звернень до LLM")
+    axes[1].yaxis.set_major_formatter(PCT)
+    for ax in axes:
+        ax.set_xlabel("Частка транзакцій з неправильним MCC")
+        ax.xaxis.set_major_formatter(PCT)
+        ax.legend(loc="best")
+    save(fig, "fig12_e8b_mcc_gate")
 
     print("Рисунки:", FIG)
 

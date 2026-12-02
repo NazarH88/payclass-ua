@@ -18,6 +18,7 @@ import matplotlib.pyplot as plt  # noqa: E402
 import numpy as np  # noqa: E402
 import pandas as pd  # noqa: E402
 import seaborn as sns  # noqa: E402
+from matplotlib.patches import FancyBboxPatch  # noqa: E402
 from matplotlib.ticker import FuncFormatter  # noqa: E402
 from sklearn.metrics import accuracy_score, confusion_matrix, f1_score  # noqa: E402
 from statsmodels.stats.contingency_tables import mcnemar  # noqa: E402
@@ -111,6 +112,78 @@ def mcnemar_row(y, a, b) -> dict:
 
 
 # ---------------- головна логіка ----------------
+
+# ---------------- схема каскаду ----------------
+
+def draw_cascade_scheme(shares: list[float], tau2: float, tau3: float, k: int, n_test: int) -> None:
+    """Рис. 0 — схема каскаду. Малюється кодом (matplotlib); частки й пороги беруться з результатів E5."""
+    fig, ax = plt.subplots(figsize=(10, 9.6))
+    ax.set_xlim(0, 100)
+    ax.set_ylim(17, 118)
+    ax.axis("off")
+    ink = "#1E293B"
+
+    def box(cx, cy, w, h, title, sub="", color="#64748B", alpha=.12, ls="-"):
+        ax.add_patch(FancyBboxPatch((cx - w / 2, cy - h / 2), w, h, boxstyle="round,pad=0.4,rounding_size=1.6",
+                                    facecolor=color, alpha=alpha, edgecolor="none"))
+        ax.add_patch(FancyBboxPatch((cx - w / 2, cy - h / 2), w, h, boxstyle="round,pad=0.4,rounding_size=1.6",
+                                    facecolor="none", edgecolor=color, lw=1.6, linestyle=ls))
+        if sub:
+            ax.text(cx, cy + 1.9, title, ha="center", va="center", fontsize=12, fontweight="bold", color=ink)
+            ax.text(cx, cy - 2.1, sub, ha="center", va="center", fontsize=10.5, color=ink, linespacing=1.25)
+        else:
+            ax.text(cx, cy, title, ha="center", va="center", fontsize=11.5, color=ink, linespacing=1.3)
+
+    def arrow(x1, y1, x2, y2, label="", dx=1.2, dy=0, ls="-", ha="left"):
+        ax.annotate("", xy=(x2, y2), xytext=(x1, y1),
+                    arrowprops=dict(arrowstyle="-|>", color=ink, lw=1.3, linestyle=ls, mutation_scale=14))
+        if label:
+            ax.text((x1 + x2) / 2 + dx, (y1 + y2) / 2 + dy, label, fontsize=10.5, color=ink, ha=ha, va="center",
+                    style="italic")
+
+    X, W, H = 46, 38, 10          # центральна колонка рівнів
+    XO, WO = 88, 20               # колонка результатів
+    XS, WS = 12, 20               # ліва колонка: допоміжні компоненти
+    ys = [94, 74, 52, 32]
+    lv_col = LEVEL_COLORS
+
+    box(X, 112, W + 22, 9, "Виписка (CSV / XLSX)  →  імпорт у єдину схему\n→  знеособлення персональних даних",
+        color="#64748B", alpha=.08)
+    arrow(X, 107.1, X, ys[0] + H / 2 + 0.6)
+
+    titles = ["Рівень 1. Правила", "Рівень 2. Ембединги + MCC", f"Рівень 3. LLM + RAG (k = {k})", "Рівень 4. Експерт"]
+    subs = ["ключові слова + таблиця MCC", "ембединг опису + MCC → LogReg",
+            "gpt-5.4-nano, відповідь у JSON", "черга перевірки в інтерфейсі"]
+    accept = ["правило\nспрацювало", f"p ≥ τ2 = {ua(tau2, 1)}", f"p ≥ τ3 = {ua(tau3, 2)}", "рішення\nексперта"]
+    for i, (y, t, sb, acc, sh) in enumerate(zip(ys, titles, subs, accept, shares)):
+        box(X, y, W, H, t, sb, color=lv_col[i], alpha=.16)
+        box(XO, y, WO, H - 1, f"категорія, рівень {i + 1}\n{ua_pct(sh)} транзакцій", color=lv_col[i], alpha=.07)
+        arrow(X + W / 2 + 0.6, y, XO - WO / 2 - 0.6, y, acc, dx=0, dy=4.4 if "\n" in acc else 3.0, ha="center")
+        if i < 3:
+            arrow(X, y - H / 2 - 0.6, X, ys[i + 1] + H / 2 + 0.6, "ні", dx=1.2, dy=2.2 if i == 1 else 0)
+
+    # База прикладів RAG і зворотний зв'язок від експерта
+    box(XS, 42, WS, 9, "База прикладів\n(train + виправлення)", color="#8B5CF6", alpha=.07)
+    arrow(XS + WS / 2 + 0.6, 45, X - W / 2 - 0.6, ys[2] - 2)
+    ax.text(XS, 50.5, "3 найближчі приклади", ha="center", fontsize=10.5, color=ink, style="italic")
+    arrow(X - W / 2 - 0.6, ys[3] + 1, XS + WS / 2 + 0.6, 39)
+    ax.text(XS, 33.8, "виправлення", ha="center", fontsize=10.5, color=ink, style="italic")
+
+    # Опційна перевірка узгодженості MCC з описом (E8b)
+    box(XS, 84, WS, 9, "Перевірка MCC\nза описом (опційно)", color="#64748B", alpha=.05, ls="--")
+    arrow(XS + WS / 2 + 0.6, 86.5, X - W / 2 - 0.6, ys[0] - 1.5, ls="--")
+    arrow(XS + WS / 2 + 0.6, 81.5, X - W / 2 - 0.6, ys[1] + 1.5, ls="--")
+
+    # Поділ на локальні рівні та звернення до API
+    ax.plot([2, 98], [62.6, 62.6], color="#94A3B8", lw=1, ls=":")
+    ax.text(98, 63.8, "локально, без LLM", ha="right", fontsize=10, color="#475569")
+    ax.text(98, 61.4, "звернення до LLM: " + ua_pct(shares[2] + shares[3]), ha="right", va="top", fontsize=10,
+            color="#475569")
+    ax.text(50, 21, f"Частки — тестова вибірка (n = {n_test}); пороги τ2, τ3 обрано на валідаційній вибірці.\n"
+                    "Перед кожним запитом до API описи знеособлюються.", ha="center", va="center", fontsize=10,
+            color="#475569", linespacing=1.4)
+    save(fig, "fig00_cascade_scheme")
+
 
 def main() -> None:
     setup_style()
@@ -321,6 +394,8 @@ def main() -> None:
     print("Таблиці:", TAB, "та", RES / "tables.md")
 
     # ================= РИСУНКИ =================
+    draw_cascade_scheme(list(t5["Тестова"]), sel5["tau2"], sel5["tau3"], e5["config"]["rag_k"], len(test))
+
     # Рис. 1 — macro-F1 з 95 % ДІ
     d = t2.sort_values("macro_f1")
     fig, ax = plt.subplots(figsize=(8, 4.8))
